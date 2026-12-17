@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: "Caria"
     given-names: "Federico"
-url: "https://github.com/caria-so/replication-packages/tree/main/part3"
+url: "https://github.com/caria-so/replication-packages/tree/main/towards_agentic_ecom_III"
 preferred-citation:
   type: report
   title: "Towards evaluating agentic ecommerce readiness. Two agents, eight shops, sixty requests"
@@ -13,4 +13,4 @@ preferred-citation:
     - family-names: "Caria"
       given-names: "Federico"
   year: 2026
-  url: "https://github.com/caria-so/replication-packages/tree/main/part3"
+  url: "https://github.com/caria-so/replication-packages/tree/main/towards_agentic_ecom_III"

@@ -1,6 +1,6 @@
 # Part III disclosure package: "Towards evaluating agentic ecommerce readiness. Two agents, eight shops, sixty requests"
 
-Published at: https://github.com/caria-so/replication-packages/tree/main/part3
+Published at: https://github.com/caria-so/replication-packages/tree/main/towards_agentic_ecom_III
 
 This folder lets a reader check where the findings of the paper come from, without access to the private repository. It holds the protocol, the setup, the scored results (reduced to what carries no request text and no page text), one evidence card for every case quoted in the paper, the data behind each figure, the analysis scripts, and the SHA-256 of **every** frozen file, released or not. The working repository stays private; this package discloses the sources of the findings and stands on its own: every link in it is relative and points to a file inside this folder.
 

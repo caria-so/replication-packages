@@ -2,7 +2,7 @@
 
 Two kinds of script.
 
-**Run from this release alone (standard library only), from `release/part3/`:**
+**Run from this release alone (standard library only), from the root of this package:**
 
 | script | reads | writes |
 |---|---|---|
