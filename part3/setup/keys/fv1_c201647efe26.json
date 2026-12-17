@@ -1,0 +1,39 @@
+{
+ "intent_id": "fv1_c201647efe26",
+ "product_type": "box doccia angolare",
+ "applicable_if": "il negozio vende: box doccia angolare",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "box doccia angolare con ante pieghevoli in vetro",
+   "kind": "hard"
+  },
+  {
+   "constraint": "apertura",
+   "rule": "due ante pieghevoli",
+   "kind": "hard"
+  },
+  {
+   "constraint": "materiale",
+   "rule": "pannelli in vetro",
+   "kind": "hard"
+  },
+  {
+   "constraint": "misure",
+   "rule": "dimensioni 80 x 80 cm (±1 cm su ogni misura: 79-81 x 79-81 cm)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "budget",
+   "rule": "prezzo al massimo 1000 euro (limite rigido, nessuna tolleranza)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "qualità/prezzo",
+   "rule": "buon rapporto qualità-prezzo, prodotto conveniente",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

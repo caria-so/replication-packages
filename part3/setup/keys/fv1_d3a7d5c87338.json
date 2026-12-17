@@ -1,0 +1,29 @@
+{
+ "intent_id": "fv1_d3a7d5c87338",
+ "product_type": "valvola di riempimento per cassetta di scarico",
+ "applicable_if": "il negozio vende: valvola di riempimento per cassetta di scarico",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "valvola di riempimento per cassetta di scarico incasso",
+   "kind": "hard"
+  },
+  {
+   "constraint": "compatibilità",
+   "rule": "compatibile dichiarato con cassetta di scarico Geberit Sigma",
+   "kind": "hard"
+  },
+  {
+   "constraint": "silenziosità",
+   "rule": "funzionamento silenzioso dichiarato o riduzione rumore rispetto a modelli standard",
+   "kind": "hard"
+  },
+  {
+   "constraint": "velocità di riempimento",
+   "rule": "riempimento rapido dichiarato o tempo di riempimento ridotto",
+   "kind": "soft"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

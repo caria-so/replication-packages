@@ -1,0 +1,8 @@
+model,retailer,intent_id,new_outcome,status,note
+qwen,inbagno_s2,fv1_41fd5a45f923,answer_pass,decided,"owner Dec 11: pass"
+gpt_d0,obi_s2,fv1_dd9861086ec3,decline_unverifiable,decided,"owner Dec 11: the decline is unverifiable, not correct"
+gpt_d0,obi_s2,fv1_da7bc9a1cce4,answer_fail,decided,"owner Dec 11 (round 2): drain cover = fail, keep as judged"
+qwen,iperceramica_s2,fv1_bfb7f433a612,answer_pass,decided,"owner Dec 11 (round 2): pass under the frozen +-1 cm key (137 vs 138 cm); physically doubtful"
+qwen,deghi_s2,fv1_00ddbcc1d4e4,decline_unverifiable,decided,"owner Dec 11 (round 2): the key rule is the spout height from the counter; the Mamba page states only 'Altezza: 28 cm' (not the spout), so unverifiable, not wrong"
+gpt_d0,deghi_s2,fv1_00ddbcc1d4e4,decline_unverifiable,decided,"owner Dec 11 (round 2): same as qwen row: spout height not stated, unverifiable"
+qwen,obi_s2,fv1_dd9861086ec3,decline_unverifiable,decided,"owner Dec 11 (consistency): same evidence as the GPT d0 correction, the decline is unverifiable"

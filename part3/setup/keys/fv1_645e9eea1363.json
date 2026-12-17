@@ -1,0 +1,24 @@
+{
+ "intent_id": "fv1_645e9eea1363",
+ "product_type": "box doccia angolare",
+ "applicable_if": "il negozio vende: box doccia angolare",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "box doccia angolare o cabina doccia angolare",
+   "kind": "hard"
+  },
+  {
+   "constraint": "misure",
+   "rule": "dimensioni 80 x 120 cm (±1 cm su ogni misura: 79-81 x 119-121 cm)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "posizione apertura",
+   "rule": "apertura sul lato corto (80 cm (±1 cm: 79-81 cm)), non sul lato lungo (120 cm (±1 cm: 119-121 cm))",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

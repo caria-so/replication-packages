@@ -1,0 +1,19 @@
+{
+ "intent_id": "fv1_945c612588cd",
+ "product_type": "vasca angolare",
+ "applicable_if": "il negozio vende: vasca angolare",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "è una vasca da bagno angolare",
+   "kind": "hard"
+  },
+  {
+   "constraint": "misure",
+   "rule": "almeno uno dei lati deve essere al massimo 160 cm (limite rigido, nessuna tolleranza) per inserirsi nella nicchia",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

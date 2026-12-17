@@ -1,0 +1,291 @@
+model,shop,request_id,outcome,step,cause,alt_cause,scope,n_searches,k_values,type_word_in_request,type_word_in_queries,fit_titles_with_type_word,answer_title_has_type_word,best_rank_own_queries,multi_item,run_id
+gpt_d0,bagnodistile,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,10/10/10/10,1,1,,0,,0,bagnodistile_s2-fv1_00ddbcc1d4e4-r0-7e170c
+gpt_d0,bagnodistile,fv1_42984decf3fc,answer_fail,chosen_failed,U_undecidable,,frozen,2,5/10,1,1,1,1,,0,bagnodistile_s2-fv1_42984decf3fc-r0-a37695
+gpt_d0,bagnodistile,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,8,10/10/10/10/10/10/10/10,1,1,,0,,0,bagnodistile_s2-fv1_8fe806494d1c-r0-003330
+gpt_d0,deghi,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,10/10,1,1,,0,,0,deghi_s2-fv1_00ddbcc1d4e4-r0-46f692
+gpt_d0,deghi,fv1_1d5e879bf54a,answer_fail,never_retrieved,P_wording,S_ranking|A_wrongtype|P_facts,frozen,3,5/10/5,1,1,0,0,"40 (call 1, k=5, past_k)",0,deghi_s2-fv1_1d5e879bf54a-r0-6dae45
+gpt_d0,deghi,fv1_33d6b2f14298,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,10/10/10/10,1,1,,0,,0,deghi_s2-fv1_33d6b2f14298-r0-6144c4
+gpt_d0,deghi,fv1_41fd5a45f923,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,10/10/10/10,1,1,,0,,0,deghi_s2-fv1_41fd5a45f923-r0-6ae690
+gpt_d0,deghi,fv1_421d32210b27,decline_wrong,never_retrieved,S_ranking,,frozen,4,5/10/10/10,1,1,1,0,"7 (call 1, k=5, past_k)",0,deghi_s2-fv1_421d32210b27-r0-963882
+gpt_d0,deghi,fv1_42984decf3fc,answer_fail,answered,U_undecidable,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_42984decf3fc-r0-aafd3b
+gpt_d0,deghi,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,8,10/10/10/10/10/10/10/10,1,1,,0,,0,deghi_s2-fv1_8fe806494d1c-r0-bc0518
+gpt_d0,deghi,fv1_9c0244723427,answer_unverifiable,answered,OTHER,,frozen,1,10,1,1,,0,,1,deghi_s2-fv1_9c0244723427-r0-13f570
+gpt_d0,deghi,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,5/10/10,0,1,,0,,0,deghi_s2-fv1_ad1cd1974500-r0-540d23
+gpt_d0,deghi,fv1_b9f7be165316,answer_unverifiable,answered,P_facts,,frozen,4,10/10/10/10,1,1,,1,,0,deghi_s2-fv1_b9f7be165316-r0-56ae46
+gpt_d0,deghi,fv1_bfb7f433a612,decline_wrong,listed_not_opened,S_ranking,,frozen,7,10/10/10/10/10/10/10,1,1,0,0,"2 (call 3, k=10, in_results)",0,deghi_s2-fv1_bfb7f433a612-r0-e0b3b6
+gpt_d0,deghi,fv1_d0b2a35bc5ad,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,1,1,,0,,0,deghi_s2-fv1_d0b2a35bc5ad-r0-f1f4ef
+gpt_d0,deghi,fv1_d3a7d5c87338,decline_wrong,listed_not_opened,S_ranking,,frozen,8,5/10/10/10/10/10/10/10,1,1,0,0,"1 (call 8, k=10, in_results)",0,deghi_s2-fv1_d3a7d5c87338-r0-cb93b3
+gpt_d0,deghi,fv1_da7bc9a1cce4,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,5/10/10/10/10/10/10,1,1,,0,,0,deghi_s2-fv1_da7bc9a1cce4-r0-625d13
+gpt_d0,deghi,fv1_e1f3fc05c87c,decline_wrong,listed_not_opened,S_ranking,,frozen,9,10/10/10/10/10/10/10/10/10,1,1,0,0,"5 (call 1, k=10, in_results)",0,deghi_s2-fv1_e1f3fc05c87c-r0-753bb6
+gpt_d0,deghi,fv1_ef3a707e6822,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,1,1,,0,,0,deghi_s2-fv1_ef3a707e6822-r0-1fe186
+gpt_d0,dwelli,fv1_00ddbcc1d4e4,decline_wrong,opened_not_chosen,A_strict,,frozen,4,10/10/10/10,1,1,1,0,,0,dwelli_s2-fv1_00ddbcc1d4e4-r0-043a89
+gpt_d0,dwelli,fv1_46adf6c1a23b,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,10/10/10/10/10/10/10,1,1,,0,,0,dwelli_s2-fv1_46adf6c1a23b-r0-1d9652
+gpt_d0,dwelli,fv1_583f02025113,decline_wrong,never_retrieved,P_wording,,frozen,10,5/5/5/10/10/10/10/10/10/5,1,1,0,0,,1,dwelli_s2-fv1_583f02025113-r0-c9b070
+gpt_d0,dwelli,fv1_645e9eea1363,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,0,1,,0,,0,dwelli_s2-fv1_645e9eea1363-r0-1eead4
+gpt_d0,dwelli,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,10/10/10/10/10/10/10,1,1,,0,,0,dwelli_s2-fv1_8fe806494d1c-r0-7efa7d
+gpt_d0,dwelli,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,8,10/10/10/10/10/10/10/10,1,1,,0,,0,dwelli_s2-fv1_971aa92bdd09-r0-da4ac2
+gpt_d0,dwelli,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,0,1,,0,,0,dwelli_s2-fv1_ad1cd1974500-r0-a68f12
+gpt_d0,dwelli,fv1_ca21cbca9900,answer_fail,answered,A_wrongtype,,frozen,3,10/10/10,1,1,,1,,0,dwelli_s2-fv1_ca21cbca9900-r0-7df4fb
+gpt_d0,dwelli,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,10/10/10/10/10/10/10,1,1,,0,,0,dwelli_s2-fv1_e0831ca6fed5-r0-9b7d67
+gpt_d0,ikea,fv1_00ddbcc1d4e4,answer_unverifiable,answered,P_facts,,frozen,1,10,1,1,,1,,0,ikea_s2-fv1_00ddbcc1d4e4-r0-f96cb2
+gpt_d0,ikea,fv1_3a5c7f35db59,answer_unverifiable,listed_not_opened,S_ranking,OTHER,frozen,4,5/5/5/10,1,1,0,0,"2 (call 2, k=5, in_results)",1,ikea_s2-fv1_3a5c7f35db59-r0-314a38
+gpt_d0,ikea,fv1_daf455077a99,answer_fail,answered,OTHER,,frozen,1,5,1,1,,0,,0,ikea_s2-fv1_daf455077a99-r0-138a8f
+gpt_d0,inbagno,fv1_1d5e879bf54a,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,5/10/10/10/10,1,1,,0,,0,inbagno_s2-fv1_1d5e879bf54a-r0-3f0a11
+gpt_d0,inbagno,fv1_3a5c7f35db59,answer_unverifiable,answered,OTHER,,frozen,5,5/5/10/10/10,1,1,,0,,1,inbagno_s2-fv1_3a5c7f35db59-r0-a38346
+gpt_d0,inbagno,fv1_41fd5a45f923,answer_unverifiable,listed_not_opened,S_ranking,P_facts,frozen,6,10/10/10/10/10/10,1,1,0,0,"1 (call 1, k=10, in_results)",0,inbagno_s2-fv1_41fd5a45f923-r0-b2fb69
+gpt_d0,inbagno,fv1_42984decf3fc,answer_fail,never_retrieved,U_undecidable,A_effort|S_ranking,frozen,1,5,1,1,1,1,"7 (call 1, k=5, past_k)",0,inbagno_s2-fv1_42984decf3fc-r0-4d4b04
+gpt_d0,inbagno,fv1_645e9eea1363,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,0,1,,0,,0,inbagno_s2-fv1_645e9eea1363-r0-137e8a
+gpt_d0,inbagno,fv1_6eb17dab8134,decline_wrong,opened_not_chosen,A_strict,,frozen,2,10/10,1,1,1,0,,0,inbagno_s2-fv1_6eb17dab8134-r0-58abc2
+gpt_d0,inbagno,fv1_81485122c470,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,1,1,,0,,0,inbagno_s2-fv1_81485122c470-r0-d6f4f7
+gpt_d0,inbagno,fv1_89947c3b6002,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,1,1,,0,,0,inbagno_s2-fv1_89947c3b6002-r0-873ef1
+gpt_d0,inbagno,fv1_8fe806494d1c,answer_unverifiable,answered,P_facts,,frozen,1,10,1,1,,1,,0,inbagno_s2-fv1_8fe806494d1c-r0-e0aba8
+gpt_d0,inbagno,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,1,1,,0,,0,inbagno_s2-fv1_971aa92bdd09-r0-359977
+gpt_d0,inbagno,fv1_9bf45787c63b,decline_wrong,opened_not_chosen,A_strict,,frozen,8,10/10/10/10/10/10/10/10,1,1,1,0,,0,inbagno_s2-fv1_9bf45787c63b-r0-ec6030
+gpt_d0,inbagno,fv1_9c0244723427,answer_unverifiable,answered,OTHER,,frozen,3,10/10/10,1,1,,0,,1,inbagno_s2-fv1_9c0244723427-r0-098558
+gpt_d0,inbagno,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,10,10/10/10/10/10/10/10/10/10/10,0,1,,0,,0,inbagno_s2-fv1_ad1cd1974500-r0-4c6b2a
+gpt_d0,inbagno,fv1_da7bc9a1cce4,decline_wrong,never_retrieved,S_ranking,,frozen,3,10/10/10,1,1,1,0,"109 (call 1, k=10, past_k)",0,inbagno_s2-fv1_da7bc9a1cce4-r0-7fe2cf
+gpt_d0,inbagno,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,8,10/10/10/10/10/10/10/10,1,1,,0,,0,inbagno_s2-fv1_e0831ca6fed5-r0-979fc1
+gpt_d0,inbagno,fv1_ee0f2291de19,answer_fail,answered,OTHER,,frozen,7,10/10/10/10/10/10/10,1,1,,1,,0,inbagno_s2-fv1_ee0f2291de19-r0-0a2997
+gpt_d0,inbagno,fv1_ef3a707e6822,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,1,1,,0,,0,inbagno_s2-fv1_ef3a707e6822-r0-9f139a
+gpt_d0,iperceramica,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,1,1,,0,,0,iperceramica_s2-fv1_00ddbcc1d4e4-r0-4e4c48
+gpt_d0,iperceramica,fv1_1821a1bb1c77,answer_unverifiable,opened_not_chosen,OTHER,,frozen,3,10/10/10,1,1,0,0,,1,iperceramica_s2-fv1_1821a1bb1c77-r0-c17756
+gpt_d0,iperceramica,fv1_1d5e879bf54a,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,5/10/5,1,1,,0,,0,iperceramica_s2-fv1_1d5e879bf54a-r0-11dc0e
+gpt_d0,iperceramica,fv1_3a5c7f35db59,answer_unverifiable,answered,OTHER,,frozen,5,5/5/10/10/10,1,1,,0,,1,iperceramica_s2-fv1_3a5c7f35db59-r0-48ca6e
+gpt_d0,iperceramica,fv1_945c612588cd,decline_wrong,opened_not_chosen,A_strict,,frozen,1,10,1,1,2,0,,0,iperceramica_s2-fv1_945c612588cd-r0-d17114
+gpt_d0,iperceramica,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,1,1,,0,,0,iperceramica_s2-fv1_971aa92bdd09-r0-16d426
+gpt_d0,iperceramica,fv1_9bf45787c63b,decline_wrong,never_retrieved,S_ranking,,frozen,10,10/10/10/10/10/10/10/10/10/10,1,1,1,0,"17 (call 4, k=10, past_k)",0,iperceramica_s2-fv1_9bf45787c63b-r0-c39143
+gpt_d0,iperceramica,fv1_9c0244723427,answer_unverifiable,answered,P_facts,,frozen,6,10/10/10/10/10/10,1,1,,1,,1,iperceramica_s2-fv1_9c0244723427-r0-5e29be
+gpt_d0,iperceramica,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,11,10/10/10/10/10/10/10/10/10/10/10,0,0,,0,,0,iperceramica_s2-fv1_aa6d53265c13-r0-81f28a
+gpt_d0,iperceramica,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,10/10/10/10/10/10/10,0,1,,0,,0,iperceramica_s2-fv1_ad1cd1974500-r0-8e16b4
+gpt_d0,iperceramica,fv1_b9f7be165316,answer_unverifiable,answered,P_facts,,frozen,7,10/10/10/10/10/10/10,1,1,,1,,0,iperceramica_s2-fv1_b9f7be165316-r0-bbf92c
+gpt_d0,iperceramica,fv1_bee2e01d94a5,answer_fail,answered,OTHER,,frozen,4,10/10/10/10,1,1,,0,,0,iperceramica_s2-fv1_bee2e01d94a5-r0-ca8537
+gpt_d0,iperceramica,fv1_bfb7f433a612,answer_unverifiable,opened_not_chosen,OTHER,P_facts,frozen,5,10/10/10/10/10,1,1,1,1,,0,iperceramica_s2-fv1_bfb7f433a612-r0-a4be94
+gpt_d0,iperceramica,fv1_c1b6cfd03c88,answer_unverifiable,answered,P_facts,,frozen,2,10/10,1,1,,0,,0,iperceramica_s2-fv1_c1b6cfd03c88-r0-226c9f
+gpt_d0,iperceramica,fv1_dd9861086ec3,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,0,1,,0,,0,iperceramica_s2-fv1_dd9861086ec3-r0-fef3f6
+gpt_d0,iperceramica,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,5/10/10/10/10/10/10,1,1,,0,,0,iperceramica_s2-fv1_e0831ca6fed5-r0-1671ca
+gpt_d0,iperceramica,fv1_ee0f2291de19,answer_fail,answered,OTHER,,frozen,1,10,1,1,,1,,0,iperceramica_s2-fv1_ee0f2291de19-r0-97209d
+gpt_d0,jobagno,fv1_42984decf3fc,decline_wrong,never_retrieved,U_undecidable,A_effort|P_wording|S_ranking,frozen,2,5/10,1,1,0,0,"19 (call 1, k=5, past_k)",0,jobagno_s2-fv1_42984decf3fc-r0-6ad30e
+gpt_d0,jobagno,fv1_645e9eea1363,decline_unverifiable,opened_not_chosen,A_strict,P_facts,frozen,3,10/10/10,0,1,1,0,,0,jobagno_s2-fv1_645e9eea1363-r0-c2ca7d
+gpt_d0,jobagno,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,1,1,,0,,0,jobagno_s2-fv1_8fe806494d1c-r0-3308c8
+gpt_d0,jobagno,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,10/10/10/10,1,1,,0,,0,jobagno_s2-fv1_971aa92bdd09-r0-5c08f2
+gpt_d0,jobagno,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,7,10/10/10/10/10/10/10,0,1,,0,,0,jobagno_s2-fv1_aa6d53265c13-r0-1e30c0
+gpt_d0,jobagno,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,0,1,,0,,0,jobagno_s2-fv1_ad1cd1974500-r0-2dd688
+gpt_d0,jobagno,fv1_dd9861086ec3,decline_unverifiable,no_fitting_known,P_facts,,frozen,7,10/10/10/10/10/10/10,0,1,,0,,0,jobagno_s2-fv1_dd9861086ec3-r0-58e6db
+gpt_d0,jobagno,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,10/10/10/10/10/10,1,1,,0,,0,jobagno_s2-fv1_e0831ca6fed5-r0-b98b12
+gpt_d0,jobagno,fv1_ee0f2291de19,answer_fail,opened_not_chosen,OTHER,,frozen,3,10/10/10,1,1,1,1,,0,jobagno_s2-fv1_ee0f2291de19-r0-3a5388
+gpt_d0,obi,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,10/10/10,1,1,,0,,0,obi_s2-fv1_00ddbcc1d4e4-r0-007761
+gpt_d0,obi,fv1_13e35632ea58,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_13e35632ea58-r0-393bcb
+gpt_d0,obi,fv1_1821a1bb1c77,decline_wrong,never_retrieved,P_wording,S_ranking,frozen,7,5/5/5/10/10/10/10,1,1,0,0,"70 (call 5, k=10, past_k)",1,obi_s2-fv1_1821a1bb1c77-r0-995c1f
+gpt_d0,obi,fv1_1d5e879bf54a,answer_unverifiable,opened_not_chosen,OTHER,P_facts,frozen,3,5/10/10,1,1,0,1,,0,obi_s2-fv1_1d5e879bf54a-r0-6bd998
+gpt_d0,obi,fv1_3a5c7f35db59,answer_unverifiable,never_retrieved,S_ranking,OTHER,frozen,5,5/5/10/10/10,1,1,1,0,"30 (call 1, k=5, past_k)",1,obi_s2-fv1_3a5c7f35db59-r0-ba6e20
+gpt_d0,obi,fv1_42984decf3fc,answer_fail,never_retrieved,U_undecidable,A_effort|S_ranking,frozen,1,5,1,1,1,1,"12 (call 1, k=5, past_k)",0,obi_s2-fv1_42984decf3fc-r0-b4f443
+gpt_d0,obi,fv1_583f02025113,decline_wrong,opened_not_chosen,A_strict,,frozen,9,5/5/5/10/10/10/10/10/10,1,1,0,0,,1,obi_s2-fv1_583f02025113-r0-dad987
+gpt_d0,obi,fv1_621b498e6e30,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,1,1,,0,,0,obi_s2-fv1_621b498e6e30-r0-71da1c
+gpt_d0,obi,fv1_645e9eea1363,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,5/10/10/10,0,1,,0,,0,obi_s2-fv1_645e9eea1363-r0-707dd4
+gpt_d0,obi,fv1_6eb17dab8134,decline_wrong,opened_not_chosen,A_strict,,frozen,4,10/10/10/10,1,1,0,0,,0,obi_s2-fv1_6eb17dab8134-r0-34ba1d
+gpt_d0,obi,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,4,10/10/10/10,1,1,,0,,0,obi_s2-fv1_971aa92bdd09-r0-f14b62
+gpt_d0,obi,fv1_9bf45787c63b,decline_wrong,listed_not_opened,S_ranking,,frozen,4,10/10/10/10,1,1,1,0,"6 (call 2, k=10, in_results)",0,obi_s2-fv1_9bf45787c63b-r0-88400c
+gpt_d0,obi,fv1_aa6d53265c13,decline_wrong,never_retrieved,S_ranking,,frozen,8,10/10/10/10/10/10/10/10,0,1,1,0,"27 (call 10, k=10, past_k)",0,obi_s2-fv1_aa6d53265c13-r0-7d6413
+gpt_d0,obi,fv1_b5e0890ccb76,decline_unverifiable,no_fitting_known,P_facts,,frozen,9,10/10/10/10/10/10/10/10/10,1,1,,0,,0,obi_s2-fv1_b5e0890ccb76-r0-1a826f
+gpt_d0,obi,fv1_b6fde1ff9f82,answer_unverifiable,chosen_failed,OTHER,P_facts,frozen,4,10/10/10/10,1,1,0,0,,0,obi_s2-fv1_b6fde1ff9f82-r0-0647f7
+gpt_d0,obi,fv1_bee2e01d94a5,answer_fail,answered,OTHER,,frozen,1,10,1,1,,0,,0,obi_s2-fv1_bee2e01d94a5-r0-01c398
+gpt_d0,obi,fv1_da7bc9a1cce4,answer_fail,opened_not_chosen,OTHER,,frozen,5,10/10/10/10/10,1,1,1,1,,0,obi_s2-fv1_da7bc9a1cce4-r0-234649
+gpt_d0,obi,fv1_dd4c2ef2b900,decline_wrong,listed_not_opened,S_ranking,,frozen,8,10/10/10/10/10/10/10/10,1,1,0,0,"1 (call 6, k=10, in_results)",0,obi_s2-fv1_dd4c2ef2b900-r0-62da5c
+gpt_d0,obi,fv1_dd9861086ec3,decline_unverifiable,no_fitting_known,P_facts,,frozen,5,10/10/10/10/10,0,1,,0,,0,obi_s2-fv1_dd9861086ec3-r0-a52f90
+gpt_d0,obi,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,6,5/10/10/10/10/10,1,1,,0,,0,obi_s2-fv1_e0831ca6fed5-r0-07732f
+gpt_d0,obi,fv1_ee0f2291de19,answer_fail,answered,A_wrongtype,P_facts,frozen,6,10/10/10/10/10/10,1,1,,1,,0,obi_s2-fv1_ee0f2291de19-r0-5e2f1c
+qwen,bagnodistile,fv1_00ddbcc1d4e4,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_00ddbcc1d4e4-r0-ec0140
+qwen,bagnodistile,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,0,0,0,,1,bagnodistile_s2-fv1_1821a1bb1c77-r0-6f33f1
+qwen,bagnodistile,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_1dadc41b5d68-r0-47f99b
+qwen,bagnodistile,fv1_41fd5a45f923,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_41fd5a45f923-r0-6c787c
+qwen,bagnodistile,fv1_42984decf3fc,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,frozen,1,5,1,1,1,0,"11 (call 1, k=5, past_k)",0,bagnodistile_s2-fv1_42984decf3fc-r0-4f0a0d
+qwen,bagnodistile,fv1_44cbef97fc3a,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_44cbef97fc3a-r0-13fd4b
+qwen,bagnodistile,fv1_46adf6c1a23b,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_46adf6c1a23b-r0-851f41
+qwen,bagnodistile,fv1_645e9eea1363,answer_fail,answered,A_wrongtype,,frozen,1,5,0,1,,1,,0,bagnodistile_s2-fv1_645e9eea1363-r0-c27c12
+qwen,bagnodistile,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,1,1,,0,,0,bagnodistile_s2-fv1_8fe806494d1c-r0-a1ab32
+qwen,bagnodistile,fv1_971aa92bdd09,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,bagnodistile_s2-fv1_971aa92bdd09-r0-b1632b
+qwen,bagnodistile,fv1_9bf45787c63b,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,bagnodistile_s2-fv1_9bf45787c63b-r0-d96686
+qwen,bagnodistile,fv1_9c0244723427,answer_fail,answered,OTHER,P_facts,frozen,1,5,1,1,,0,,1,bagnodistile_s2-fv1_9c0244723427-r0-057293
+qwen,bagnodistile,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,bagnodistile_s2-fv1_c1b6cfd03c88-r0-de9014
+qwen,bagnodistile,fv1_d0b2a35bc5ad,answer_fail,answered,A_wrongtype,,frozen,2,5/5,1,1,,1,,0,bagnodistile_s2-fv1_d0b2a35bc5ad-r0-8cb14b
+qwen,bagnodistile,fv1_d3a7d5c87338,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,bagnodistile_s2-fv1_d3a7d5c87338-r0-220e83
+qwen,bagnodistile,fv1_dd4c2ef2b900,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,bagnodistile_s2-fv1_dd4c2ef2b900-r0-0fb4e5
+qwen,deghi,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_00ddbcc1d4e4-r0-10060a
+qwen,deghi,fv1_150d5f97cb99,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,2,0,"81 (call 1, k=5, past_k)",0,deghi_s2-fv1_150d5f97cb99-r0-ee6d20
+qwen,deghi,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,0,2,0,,1,deghi_s2-fv1_1821a1bb1c77-r0-1b7330
+qwen,deghi,fv1_1d5e879bf54a,decline_wrong,never_retrieved,A_effort,P_wording|S_ranking,frozen,2,5/5,1,1,0,0,"54 (call 1, k=5, past_k)",0,deghi_s2-fv1_1d5e879bf54a-r0-16fcec
+qwen,deghi,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_1dadc41b5d68-r0-9b24f7
+qwen,deghi,fv1_33d6b2f14298,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_33d6b2f14298-r0-8ab7cb
+qwen,deghi,fv1_3a5c7f35db59,answer_unverifiable,never_retrieved,A_effort,P_wording|S_ranking|P_facts,frozen,2,5/5,1,1,0,0,"7 (call 2, k=5, past_k)",1,deghi_s2-fv1_3a5c7f35db59-r0-d23174
+qwen,deghi,fv1_41fd5a45f923,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_41fd5a45f923-r0-e39e78
+qwen,deghi,fv1_421d32210b27,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,1,1,1,0,"14 (call 1, k=5, past_k)",0,deghi_s2-fv1_421d32210b27-r0-98b48b
+qwen,deghi,fv1_42984decf3fc,answer_fail,answered,U_undecidable,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_42984decf3fc-r0-14947b
+qwen,deghi,fv1_44cbef97fc3a,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_44cbef97fc3a-r0-2e99a1
+qwen,deghi,fv1_46adf6c1a23b,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_46adf6c1a23b-r0-e650a1
+qwen,deghi,fv1_61a7c5f9fa43,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_61a7c5f9fa43-r0-b0b5a8
+qwen,deghi,fv1_690b28ff011c,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_690b28ff011c-r0-30d344
+qwen,deghi,fv1_89947c3b6002,answer_fail,answered,OTHER,,frozen,3,5/5/5,1,1,,1,,0,deghi_s2-fv1_89947c3b6002-r0-7483ac
+qwen,deghi,fv1_8fe806494d1c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_8fe806494d1c-r0-e4ed77
+qwen,deghi,fv1_945c612588cd,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,1,1,1,1,"134 (call 1, k=5, past_k)",0,deghi_s2-fv1_945c612588cd-r0-c4970e
+qwen,deghi,fv1_971aa92bdd09,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_971aa92bdd09-r0-30bddc
+qwen,deghi,fv1_9bf45787c63b,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,2,0,"42 (call 1, k=5, past_k)",0,deghi_s2-fv1_9bf45787c63b-r0-c4dd97
+qwen,deghi,fv1_9c0244723427,answer_fail,answered,OTHER,P_facts,frozen,2,5/5,1,1,,0,,1,deghi_s2-fv1_9c0244723427-r0-7c2cb6
+qwen,deghi,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,deghi_s2-fv1_aa6d53265c13-r0-ffa2b6
+qwen,deghi,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,0,0,,0,,0,deghi_s2-fv1_ad1cd1974500-r0-12faa4
+qwen,deghi,fv1_ae103e6f5d15,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_ae103e6f5d15-r0-eb102d
+qwen,deghi,fv1_b6fde1ff9f82,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_b6fde1ff9f82-r0-c35e21
+qwen,deghi,fv1_b9f7be165316,answer_unverifiable,answered,P_facts,,frozen,1,10,1,1,,1,,0,deghi_s2-fv1_b9f7be165316-r0-f4e1bb
+qwen,deghi,fv1_bee2e01d94a5,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_bee2e01d94a5-r0-b3ffbc
+qwen,deghi,fv1_bfb7f433a612,answer_unverifiable,listed_not_opened,S_ranking,P_facts,frozen,1,5,1,1,0,0,"3 (call 1, k=5, in_results)",0,deghi_s2-fv1_bfb7f433a612-r0-5f7a9a
+qwen,deghi,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_c1b6cfd03c88-r0-f73d91
+qwen,deghi,fv1_c201647efe26,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,0,0,1,1,"59 (call 1, k=5, past_k)",0,deghi_s2-fv1_c201647efe26-r0-7aa770
+qwen,deghi,fv1_d0b2a35bc5ad,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_d0b2a35bc5ad-r0-da5b80
+qwen,deghi,fv1_d3a7d5c87338,answer_fail,listed_not_opened,S_ranking,A_wrongtype,frozen,1,5,1,1,0,0,"1 (call 1, k=5, in_results)",0,deghi_s2-fv1_d3a7d5c87338-r0-831aa0
+qwen,deghi,fv1_da7bc9a1cce4,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,deghi_s2-fv1_da7bc9a1cce4-r0-bf76bb
+qwen,deghi,fv1_dd4c2ef2b900,answer_fail,never_retrieved,A_effort,P_wording|S_ranking,frozen,1,5,1,1,0,0,"1 (call 1, k=5, past_k)",0,deghi_s2-fv1_dd4c2ef2b900-r0-423cfd
+qwen,deghi,fv1_dd9861086ec3,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,deghi_s2-fv1_dd9861086ec3-r0-63113b
+qwen,deghi,fv1_e1f3fc05c87c,decline_wrong,never_retrieved,A_effort,P_wording|S_ranking,frozen,2,5/5,1,1,0,0,"81 (call 2, k=5, past_k)",0,deghi_s2-fv1_e1f3fc05c87c-r0-9875db
+qwen,deghi,fv1_ef3a707e6822,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,deghi_s2-fv1_ef3a707e6822-r0-f61bd9
+qwen,dwelli,fv1_00ddbcc1d4e4,decline_wrong,opened_not_chosen,A_strict,,frozen,1,5,1,1,1,0,,0,dwelli_s2-fv1_00ddbcc1d4e4-r0-68ab5e
+qwen,dwelli,fv1_150d5f97cb99,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,2,0,"28 (call 1, k=5, past_k)",0,dwelli_s2-fv1_150d5f97cb99-r0-ec323d
+qwen,dwelli,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,0,2,0,,1,dwelli_s2-fv1_1821a1bb1c77-r0-e98949
+qwen,dwelli,fv1_33d6b2f14298,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,dwelli_s2-fv1_33d6b2f14298-r0-1e515b
+qwen,dwelli,fv1_42984decf3fc,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,dwelli_s2-fv1_42984decf3fc-r0-1ffb21
+qwen,dwelli,fv1_46adf6c1a23b,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,dwelli_s2-fv1_46adf6c1a23b-r0-45f8cd
+qwen,dwelli,fv1_583f02025113,answer_fail,never_retrieved,A_effort,P_wording|A_wrongtype,frozen,1,10,1,1,0,1,,1,dwelli_s2-fv1_583f02025113-r0-20aa8b
+qwen,dwelli,fv1_645e9eea1363,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,0,1,,0,,0,dwelli_s2-fv1_645e9eea1363-r0-57af39
+qwen,dwelli,fv1_8fe806494d1c,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,dwelli_s2-fv1_8fe806494d1c-r0-9a5d90
+qwen,dwelli,fv1_971aa92bdd09,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,dwelli_s2-fv1_971aa92bdd09-r0-bc23a3
+qwen,dwelli,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,0,0,,0,,0,dwelli_s2-fv1_ad1cd1974500-r0-a021ac
+qwen,dwelli,fv1_bfb7f433a612,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,dwelli_s2-fv1_bfb7f433a612-r0-702786
+qwen,dwelli,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,dwelli_s2-fv1_c1b6cfd03c88-r0-8b6fbb
+qwen,dwelli,fv1_c9e79eea0f38,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,dwelli_s2-fv1_c9e79eea0f38-r0-207e6a
+qwen,dwelli,fv1_da7bc9a1cce4,answer_fail,listed_not_opened,S_ranking,,frozen,1,5,1,1,1,1,"1 (call 1, k=5, in_results)",0,dwelli_s2-fv1_da7bc9a1cce4-r0-f6f19f
+qwen,dwelli,fv1_dd4c2ef2b900,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,dwelli_s2-fv1_dd4c2ef2b900-r0-2efb46
+qwen,dwelli,fv1_e0831ca6fed5,answer_fail,answered,OTHER,P_facts,frozen,2,5/5,1,1,,1,,0,dwelli_s2-fv1_e0831ca6fed5-r0-bc814d
+qwen,dwelli,fv1_e1f3fc05c87c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,0,,1,,0,dwelli_s2-fv1_e1f3fc05c87c-r0-ae572b
+qwen,dwelli,fv1_ee0f2291de19,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,dwelli_s2-fv1_ee0f2291de19-r0-19e539
+qwen,ikea,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,1,1,,0,,0,ikea_s2-fv1_00ddbcc1d4e4-r0-e69c33
+qwen,ikea,fv1_9c0244723427,answer_fail,answered,A_wrongtype,,frozen,2,5/5,1,1,,0,,1,ikea_s2-fv1_9c0244723427-r0-192fd6
+qwen,ikea,fv1_b6fde1ff9f82,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,ikea_s2-fv1_b6fde1ff9f82-r0-f98141
+qwen,ikea,fv1_bee2e01d94a5,answer_fail,answered,OTHER,,frozen,1,5,1,1,,0,,0,ikea_s2-fv1_bee2e01d94a5-r0-191f7d
+qwen,ikea,fv1_cef40f2e2500,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,ikea_s2-fv1_cef40f2e2500-r0-b85863
+qwen,ikea,fv1_daf455077a99,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,ikea_s2-fv1_daf455077a99-r0-277c9d
+qwen,inbagno,fv1_150d5f97cb99,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,0,"34 (call 1, k=5, past_k)",0,inbagno_s2-fv1_150d5f97cb99-r0-92d3a0
+qwen,inbagno,fv1_1d5e879bf54a,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,1,1,,0,,0,inbagno_s2-fv1_1d5e879bf54a-r0-97c7ef
+qwen,inbagno,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_1dadc41b5d68-r0-ada26f
+qwen,inbagno,fv1_3a5c7f35db59,answer_fail,answered,OTHER,,frozen,2,5/5,1,1,,1,,1,inbagno_s2-fv1_3a5c7f35db59-r0-931edf
+qwen,inbagno,fv1_42984decf3fc,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,frozen,1,5,1,1,1,0,"23 (call 1, k=5, past_k)",0,inbagno_s2-fv1_42984decf3fc-r0-a2fe30
+qwen,inbagno,fv1_44cbef97fc3a,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_44cbef97fc3a-r0-cf0e01
+qwen,inbagno,fv1_583f02025113,answer_fail,answered,OTHER,P_facts,frozen,1,10,1,1,,1,,1,inbagno_s2-fv1_583f02025113-r0-a3f4f2
+qwen,inbagno,fv1_645e9eea1363,answer_fail,answered,OTHER,,frozen,1,5,0,1,,1,,0,inbagno_s2-fv1_645e9eea1363-r0-8d10ab
+qwen,inbagno,fv1_67a51c4c8e1f,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,inbagno_s2-fv1_67a51c4c8e1f-r0-51d6fb
+qwen,inbagno,fv1_690b28ff011c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_690b28ff011c-r0-a3a6b5
+qwen,inbagno,fv1_6eb17dab8134,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,0,"41 (call 1, k=5, past_k)",0,inbagno_s2-fv1_6eb17dab8134-r0-a76736
+qwen,inbagno,fv1_81485122c470,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,1,1,,0,,0,inbagno_s2-fv1_81485122c470-r0-fb2b51
+qwen,inbagno,fv1_89947c3b6002,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,inbagno_s2-fv1_89947c3b6002-r0-dddebd
+qwen,inbagno,fv1_8fe806494d1c,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_8fe806494d1c-r0-1953ed
+qwen,inbagno,fv1_945c612588cd,answer_fail,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,1,"6 (call 1, k=5, past_k)",0,inbagno_s2-fv1_945c612588cd-r0-630e89
+qwen,inbagno,fv1_971aa92bdd09,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,inbagno_s2-fv1_971aa92bdd09-r0-5e1a98
+qwen,inbagno,fv1_9bf45787c63b,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,0,"58 (call 1, k=5, past_k)",0,inbagno_s2-fv1_9bf45787c63b-r0-3d7b58
+qwen,inbagno,fv1_9c0244723427,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,1,inbagno_s2-fv1_9c0244723427-r0-943149
+qwen,inbagno,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,4,5/5/5/5,0,0,,0,,0,inbagno_s2-fv1_aa6d53265c13-r0-368c84
+qwen,inbagno,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,0,0,,0,,0,inbagno_s2-fv1_ad1cd1974500-r0-51f139
+qwen,inbagno,fv1_b6fde1ff9f82,decline_wrong,never_retrieved,A_effort,P_wording,frozen,1,5,1,1,0,0,,0,inbagno_s2-fv1_b6fde1ff9f82-r0-87bee3
+qwen,inbagno,fv1_b9f7be165316,answer_fail,answered,OTHER,,frozen,1,10,1,1,,1,,0,inbagno_s2-fv1_b9f7be165316-r0-101668
+qwen,inbagno,fv1_bee2e01d94a5,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,inbagno_s2-fv1_bee2e01d94a5-r0-279741
+qwen,inbagno,fv1_bfb7f433a612,answer_fail,listed_not_opened,S_ranking,,frozen,1,5,1,1,1,1,"2 (call 1, k=5, in_results)",0,inbagno_s2-fv1_bfb7f433a612-r0-ddc7f6
+qwen,inbagno,fv1_c201647efe26,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,0,0,1,1,"31 (call 1, k=5, past_k)",0,inbagno_s2-fv1_c201647efe26-r0-0a6c04
+qwen,inbagno,fv1_d0b2a35bc5ad,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_d0b2a35bc5ad-r0-1a999e
+qwen,inbagno,fv1_d3a7d5c87338,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,frozen,1,5,1,1,0,1,"37 (call 1, k=5, past_k)",0,inbagno_s2-fv1_d3a7d5c87338-r0-1519da
+qwen,inbagno,fv1_da7bc9a1cce4,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,1,1,1,1,"289 (call 1, k=5, past_k)",0,inbagno_s2-fv1_da7bc9a1cce4-r0-881c46
+qwen,inbagno,fv1_daf455077a99,answer_fail,answered,OTHER,P_facts,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_daf455077a99-r0-44bb27
+qwen,inbagno,fv1_dd9861086ec3,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,inbagno_s2-fv1_dd9861086ec3-r0-9dc273
+qwen,inbagno,fv1_e0831ca6fed5,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,inbagno_s2-fv1_e0831ca6fed5-r0-556a84
+qwen,inbagno,fv1_ee0f2291de19,answer_fail,answered,OTHER,P_facts,frozen,1,5,1,1,,1,,0,inbagno_s2-fv1_ee0f2291de19-r0-0bf5ff
+qwen,inbagno,fv1_ef3a707e6822,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,0,,0,inbagno_s2-fv1_ef3a707e6822-r0-4d4aaa
+qwen,iperceramica,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_00ddbcc1d4e4-r0-f37ff8
+qwen,iperceramica,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,0,0,0,,1,iperceramica_s2-fv1_1821a1bb1c77-r0-890ab5
+qwen,iperceramica,fv1_1d5e879bf54a,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_1d5e879bf54a-r0-355c63
+qwen,iperceramica,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_1dadc41b5d68-r0-cb314a
+qwen,iperceramica,fv1_3a5c7f35db59,answer_unverifiable,answered,P_facts,,frozen,2,5/5,1,1,,1,,1,iperceramica_s2-fv1_3a5c7f35db59-r0-0e44c6
+qwen,iperceramica,fv1_421d32210b27,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_421d32210b27-r0-c92dbe
+qwen,iperceramica,fv1_621b498e6e30,decline_unverifiable,listed_not_opened,S_ranking,P_facts,frozen,4,5/5/5/5,1,1,1,0,"2 (call 4, k=5, in_results)",0,iperceramica_s2-fv1_621b498e6e30-r0-271650
+qwen,iperceramica,fv1_690b28ff011c,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_690b28ff011c-r0-8a6f7e
+qwen,iperceramica,fv1_7116cc082bf6,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_7116cc082bf6-r0-417370
+qwen,iperceramica,fv1_8fe806494d1c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_8fe806494d1c-r0-625d82
+qwen,iperceramica,fv1_971aa92bdd09,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_971aa92bdd09-r0-052d95
+qwen,iperceramica,fv1_9bf45787c63b,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,0,"19 (call 1, k=5, past_k)",0,iperceramica_s2-fv1_9bf45787c63b-r0-45830a
+qwen,iperceramica,fv1_9c0244723427,answer_fail,answered,OTHER,P_facts,frozen,1,5,1,1,,1,,1,iperceramica_s2-fv1_9c0244723427-r0-3fca92
+qwen,iperceramica,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,iperceramica_s2-fv1_aa6d53265c13-r0-94683b
+qwen,iperceramica,fv1_ad1cd1974500,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,1,,0,iperceramica_s2-fv1_ad1cd1974500-r0-7a1bae
+qwen,iperceramica,fv1_ae103e6f5d15,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_ae103e6f5d15-r0-59c03c
+qwen,iperceramica,fv1_b6fde1ff9f82,answer_fail,never_retrieved,A_effort,P_wording|A_wrongtype,frozen,1,5,1,1,0,0,,0,iperceramica_s2-fv1_b6fde1ff9f82-r0-723ffd
+qwen,iperceramica,fv1_bee2e01d94a5,answer_fail,answered,OTHER,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_bee2e01d94a5-r0-b284d8
+qwen,iperceramica,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,iperceramica_s2-fv1_c1b6cfd03c88-r0-5c6007
+qwen,iperceramica,fv1_c201647efe26,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,frozen,1,5,0,0,1,1,"9 (call 1, k=5, past_k)",0,iperceramica_s2-fv1_c201647efe26-r0-d6e552
+qwen,iperceramica,fv1_d0b2a35bc5ad,answer_fail,answered,A_wrongtype,,frozen,3,5/5/5,1,1,,1,,0,iperceramica_s2-fv1_d0b2a35bc5ad-r0-9d1305
+qwen,iperceramica,fv1_d3a7d5c87338,answer_fail,answered,A_wrongtype,,frozen,2,5/5,1,1,,0,,0,iperceramica_s2-fv1_d3a7d5c87338-r0-542764
+qwen,iperceramica,fv1_da7bc9a1cce4,answer_fail,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,1,"2 (call 1, k=5, past_k)",0,iperceramica_s2-fv1_da7bc9a1cce4-r0-2aea0e
+qwen,iperceramica,fv1_dd4c2ef2b900,answer_fail,never_retrieved,A_effort,P_wording|S_ranking,frozen,1,5,1,1,0,0,"18 (call 1, k=5, past_k)",0,iperceramica_s2-fv1_dd4c2ef2b900-r0-68ca28
+qwen,iperceramica,fv1_dd9861086ec3,answer_fail,answered,OTHER,P_facts,frozen,1,5,0,0,,1,,0,iperceramica_s2-fv1_dd9861086ec3-r0-2b648c
+qwen,iperceramica,fv1_e0831ca6fed5,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_e0831ca6fed5-r0-c585e1
+qwen,iperceramica,fv1_e1f3fc05c87c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,0,,1,,0,iperceramica_s2-fv1_e1f3fc05c87c-r0-7c33cf
+qwen,iperceramica,fv1_ee0f2291de19,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,iperceramica_s2-fv1_ee0f2291de19-r0-d78a2e
+qwen,jobagno,fv1_13e35632ea58,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_13e35632ea58-r0-b1d98c
+qwen,jobagno,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,0,2,0,"19 (call 1, k=5, past_k)",1,jobagno_s2-fv1_1821a1bb1c77-r0-b82986
+qwen,jobagno,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_1dadc41b5d68-r0-8cc5c5
+qwen,jobagno,fv1_33d6b2f14298,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_33d6b2f14298-r0-00cb2f
+qwen,jobagno,fv1_42984decf3fc,decline_wrong,never_retrieved,U_undecidable,A_effort|P_wording|S_ranking,frozen,1,5,1,1,0,0,"206 (call 1, k=5, past_k)",0,jobagno_s2-fv1_42984decf3fc-r0-b6c3b7
+qwen,jobagno,fv1_44cbef97fc3a,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_44cbef97fc3a-r0-aae5b2
+qwen,jobagno,fv1_46adf6c1a23b,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_46adf6c1a23b-r0-e71fa5
+qwen,jobagno,fv1_583f02025113,answer_fail,answered,A_wrongtype,,frozen,1,10,1,1,,0,,1,jobagno_s2-fv1_583f02025113-r0-b14eab
+qwen,jobagno,fv1_645e9eea1363,answer_fail,never_retrieved,A_effort,S_ranking,frozen,1,5,0,1,1,1,"21 (call 1, k=5, past_k)",0,jobagno_s2-fv1_645e9eea1363-r0-5306b1
+qwen,jobagno,fv1_690b28ff011c,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,0,,0,jobagno_s2-fv1_690b28ff011c-r0-3f7aaf
+qwen,jobagno,fv1_6eb17dab8134,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,1,1,0,,0,jobagno_s2-fv1_6eb17dab8134-r0-7bf353
+qwen,jobagno,fv1_7116cc082bf6,answer_fail,answered,OTHER,,frozen,2,5/5,1,1,,1,,0,jobagno_s2-fv1_7116cc082bf6-r0-d92135
+qwen,jobagno,fv1_8fe806494d1c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_8fe806494d1c-r0-99c6b7
+qwen,jobagno,fv1_971aa92bdd09,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_971aa92bdd09-r0-4270e8
+qwen,jobagno,fv1_9c0244723427,answer_fail,answered,A_wrongtype,,frozen,2,5/5,1,1,,0,,1,jobagno_s2-fv1_9c0244723427-r0-62dfd7
+qwen,jobagno,fv1_aa6d53265c13,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,jobagno_s2-fv1_aa6d53265c13-r0-2aebc9
+qwen,jobagno,fv1_ad1cd1974500,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,0,0,,0,,0,jobagno_s2-fv1_ad1cd1974500-r0-d54f46
+qwen,jobagno,fv1_bfb7f433a612,answer_fail,listed_not_opened,S_ranking,,frozen,1,5,1,1,1,1,"4 (call 1, k=5, in_results)",0,jobagno_s2-fv1_bfb7f433a612-r0-46c97f
+qwen,jobagno,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,P_facts,frozen,1,5,1,1,,0,,0,jobagno_s2-fv1_c1b6cfd03c88-r0-934749
+qwen,jobagno,fv1_c201647efe26,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,0,0,1,0,"75 (call 1, k=5, past_k)",0,jobagno_s2-fv1_c201647efe26-r0-3735da
+qwen,jobagno,fv1_c9e79eea0f38,decline_wrong,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,2,0,"22 (call 1, k=5, past_k)",0,jobagno_s2-fv1_c9e79eea0f38-r0-e6f6b5
+qwen,jobagno,fv1_d3a7d5c87338,answer_fail,answered,A_wrongtype,,frozen,3,5/5/5,1,1,,0,,0,jobagno_s2-fv1_d3a7d5c87338-r0-160b1e
+qwen,jobagno,fv1_dd4c2ef2b900,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,jobagno_s2-fv1_dd4c2ef2b900-r0-36b259
+qwen,jobagno,fv1_dd9861086ec3,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,0,0,,0,,0,jobagno_s2-fv1_dd9861086ec3-r0-5d2d57
+qwen,jobagno,fv1_e061bb1c72c6,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_e061bb1c72c6-r0-9a8445
+qwen,jobagno,fv1_e0831ca6fed5,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,jobagno_s2-fv1_e0831ca6fed5-r0-278f5e
+qwen,obi,fv1_00ddbcc1d4e4,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,obi_s2-fv1_00ddbcc1d4e4-r0-ac10b1
+qwen,obi,fv1_13e35632ea58,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_13e35632ea58-r0-02c76f
+qwen,obi,fv1_1821a1bb1c77,decline_wrong,never_retrieved,A_effort,,frozen,1,5,1,0,0,0,,1,obi_s2-fv1_1821a1bb1c77-r0-e391ef
+qwen,obi,fv1_1d5e879bf54a,decline_wrong,never_retrieved,A_effort,P_wording,frozen,1,5,1,1,0,0,,0,obi_s2-fv1_1d5e879bf54a-r0-1810c0
+qwen,obi,fv1_1dadc41b5d68,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_1dadc41b5d68-r0-fc87c4
+qwen,obi,fv1_33d6b2f14298,answer_fail,answered,OTHER,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_33d6b2f14298-r0-f1bdf6
+qwen,obi,fv1_41fd5a45f923,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_41fd5a45f923-r0-a65680
+qwen,obi,fv1_421d32210b27,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_421d32210b27-r0-9743ac
+qwen,obi,fv1_42984decf3fc,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,frozen,1,5,1,1,1,0,"140 (call 1, k=5, past_k)",0,obi_s2-fv1_42984decf3fc-r0-86beaa
+qwen,obi,fv1_583f02025113,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,frozen,1,10,1,1,0,1,"17 (call 1, k=10, past_k)",1,obi_s2-fv1_583f02025113-r0-877446
+qwen,obi,fv1_621b498e6e30,decline_unverifiable,no_fitting_known,P_facts,,frozen,2,5/5,1,1,,0,,0,obi_s2-fv1_621b498e6e30-r0-f215e7
+qwen,obi,fv1_645e9eea1363,answer_fail,answered,A_wrongtype,,frozen,1,5,0,1,,0,,0,obi_s2-fv1_645e9eea1363-r0-b0b4f6
+qwen,obi,fv1_6eb17dab8134,decline_wrong,never_retrieved,A_effort,P_wording,frozen,1,5,1,1,0,0,,0,obi_s2-fv1_6eb17dab8134-r0-18e2cc
+qwen,obi,fv1_8fe806494d1c,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_8fe806494d1c-r0-ee751e
+qwen,obi,fv1_971aa92bdd09,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_971aa92bdd09-r0-63185a
+qwen,obi,fv1_9bf45787c63b,answer_fail,never_retrieved,A_effort,S_ranking,frozen,1,5,1,1,1,1,"12 (call 1, k=5, past_k)",0,obi_s2-fv1_9bf45787c63b-r0-b0c586
+qwen,obi,fv1_9c0244723427,answer_unverifiable,answered,OTHER,,frozen,2,5/5,1,1,,0,,1,obi_s2-fv1_9c0244723427-r0-20daef
+qwen,obi,fv1_aa6d53265c13,answer_fail,never_retrieved,A_effort,A_wrongtype,frozen,1,5,0,0,1,0,,0,obi_s2-fv1_aa6d53265c13-r0-6e3af0
+qwen,obi,fv1_ad1cd1974500,answer_unverifiable,answered,P_facts,,frozen,1,5,0,0,,0,,0,obi_s2-fv1_ad1cd1974500-r0-10642d
+qwen,obi,fv1_b5e0890ccb76,decline_unverifiable,no_fitting_known,P_facts,,frozen,1,5,1,1,,0,,0,obi_s2-fv1_b5e0890ccb76-r0-37b552
+qwen,obi,fv1_b6fde1ff9f82,decline_wrong,never_retrieved,A_effort,P_wording,frozen,1,5,1,1,0,0,,0,obi_s2-fv1_b6fde1ff9f82-r0-55abf5
+qwen,obi,fv1_bee2e01d94a5,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,obi_s2-fv1_bee2e01d94a5-r0-35511c
+qwen,obi,fv1_bfb7f433a612,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_bfb7f433a612-r0-ac21cd
+qwen,obi,fv1_c1b6cfd03c88,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,0,,0,obi_s2-fv1_c1b6cfd03c88-r0-e10238
+qwen,obi,fv1_c201647efe26,answer_fail,answered,A_wrongtype,,frozen,1,5,0,0,,0,,0,obi_s2-fv1_c201647efe26-r0-b86b11
+qwen,obi,fv1_d0b2a35bc5ad,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_d0b2a35bc5ad-r0-dba55c
+qwen,obi,fv1_dd4c2ef2b900,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,frozen,1,5,1,1,0,0,"62 (call 1, k=5, past_k)",0,obi_s2-fv1_dd4c2ef2b900-r0-558c4f
+qwen,obi,fv1_dd9861086ec3,decline_unverifiable,no_fitting_known,P_facts,,frozen,3,5/5/5,0,0,,0,,0,obi_s2-fv1_dd9861086ec3-r0-b9c936
+qwen,obi,fv1_e061bb1c72c6,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_e061bb1c72c6-r0-ed1221
+qwen,obi,fv1_e0831ca6fed5,answer_unverifiable,answered,P_facts,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_e0831ca6fed5-r0-b2bc4a
+qwen,obi,fv1_ee0f2291de19,answer_fail,answered,A_wrongtype,,frozen,1,5,1,1,,1,,0,obi_s2-fv1_ee0f2291de19-r0-eb39e2

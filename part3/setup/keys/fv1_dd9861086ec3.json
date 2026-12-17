@@ -1,0 +1,44 @@
+{
+ "intent_id": "fv1_dd9861086ec3",
+ "product_type": "vasca idromassaggio",
+ "applicable_if": "il negozio vende: vasca idromassaggio",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "vasca idromassaggio",
+   "kind": "hard"
+  },
+  {
+   "constraint": "pannello laterale",
+   "rule": "dotata di pannello laterale",
+   "kind": "hard"
+  },
+  {
+   "constraint": "colore pannello",
+   "rule": "pannello laterale preferibilmente non bianco",
+   "kind": "soft"
+  },
+  {
+   "constraint": "scarico",
+   "rule": "scarico in posizione centrale",
+   "kind": "hard"
+  },
+  {
+   "constraint": "forma",
+   "rule": "forma rettangolare",
+   "kind": "hard"
+  },
+  {
+   "constraint": "cuscini",
+   "rule": "dotata di doppio cuscino (uno per lato/parte)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "qualità/fascia",
+   "rule": "prodotto di buona qualità ma non top di gamma",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

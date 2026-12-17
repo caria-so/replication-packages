@@ -1,0 +1,17 @@
+file,line,retailer,intent_id,url,quote_ok,rule_quotes,rule_quotes_flagged_n,rule_quotes_still_not_found
+judged_bagnodistile.csv,49,bagnodistile_s2,fv1_cef40f2e2500,https://www.bagnodistile.com/wellnessspa/347-canaletta-per-doccia-sifonata-cm-80--693059701396.html,n,2,1,0
+judged_bagnodistile.csv,109,bagnodistile_s2,fv1_cef40f2e2500,https://www.bagnodistile.com/wellnessspa/347-canaletta-per-doccia-sifonata-cm-80--693059701396.html,n,2,1,0
+judged_deghi.csv,119,deghi_s2,fv1_ee0f2291de19,https://www.deghi.it/box-doccia-70x100-cm-lato-fisso-specchiato-con-battente-e-profilo-cromo-200h-artego-duo,n,5,1,1
+judged_iperceramica.csv,31,iperceramica_s2,fv1_8fe806494d1c,https://www.iperceramica.it/it/ita/catalogo/mamoli-passo-rapido-incasso-girevole-3-4,n,3,3,0
+judged_iperceramica.csv,83,iperceramica_s2,fv1_621b498e6e30,https://www.iperceramica.it/it/ita/catalogo/sedile-doccia-ribaltabile-hug-bianco,n,4,1,0
+judged_iperceramica.csv,101,iperceramica_s2,fv1_b6fde1ff9f82,https://www.iperceramica.it/it/ita/catalogo/mensola-doppia-portaoggetti-clear-trasparente,n,3,2,0
+judged_iperceramica.csv,114,iperceramica_s2,fv1_dd4c2ef2b900,https://www.iperceramica.it/it/ita/catalogo/neptum-box-doccia-1a-sc-p2f-80x120,n,3,1,1
+judged_iperceramica.csv,131,iperceramica_s2,fv1_b6fde1ff9f82,https://www.iperceramica.it/it/ita/catalogo/mensola-doppia-portaoggetti-clear-trasparente,n,3,2,0
+final_judged.csv,245,deghi_s2,fv1_ee0f2291de19,https://www.deghi.it/box-doccia-70x100-cm-lato-fisso-specchiato-con-battente-e-profilo-cromo-200h-artego-duo,n,5,1,1
+final_judged.csv,553,iperceramica_s2,fv1_8fe806494d1c,https://www.iperceramica.it/it/ita/catalogo/mamoli-passo-rapido-incasso-girevole-3-4,n,3,3,0
+final_judged.csv,605,iperceramica_s2,fv1_621b498e6e30,https://www.iperceramica.it/it/ita/catalogo/sedile-doccia-ribaltabile-hug-bianco,n,4,1,0
+final_judged.csv,623,iperceramica_s2,fv1_b6fde1ff9f82,https://www.iperceramica.it/it/ita/catalogo/mensola-doppia-portaoggetti-clear-trasparente,n,3,2,0
+final_judged.csv,636,iperceramica_s2,fv1_dd4c2ef2b900,https://www.iperceramica.it/it/ita/catalogo/neptum-box-doccia-1a-sc-p2f-80x120,n,3,1,1
+final_judged.csv,653,iperceramica_s2,fv1_b6fde1ff9f82,https://www.iperceramica.it/it/ita/catalogo/mensola-doppia-portaoggetti-clear-trasparente,n,3,2,0
+final_judged.csv,963,bagnodistile_s2,fv1_cef40f2e2500,https://www.bagnodistile.com/wellnessspa/347-canaletta-per-doccia-sifonata-cm-80--693059701396.html,n,2,1,0
+final_judged.csv,1023,bagnodistile_s2,fv1_cef40f2e2500,https://www.bagnodistile.com/wellnessspa/347-canaletta-per-doccia-sifonata-cm-80--693059701396.html,n,2,1,0

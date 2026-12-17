@@ -1,0 +1,5 @@
+basis,model,successes,pairs,rate,ci95_low,ci95_high
+all answerable pairs,GPT-5.5,58,92,0.6304,0.5284,0.722
+all answerable pairs,Qwen2.5-32B,38,92,0.413,0.3179,0.5152
+pairs the model did not help define,GPT-5.5,42,75,0.56,0.4475,0.6667
+pairs the model did not help define,Qwen2.5-32B,31,85,0.3647,0.2703,0.4708

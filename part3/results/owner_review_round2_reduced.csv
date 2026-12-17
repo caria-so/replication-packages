@@ -1,0 +1,4 @@
+row_id,model,shop,request_hash,verdict_first_pass,verdict_now,candidate_url,quote,OWNER: verdict
+gpt_d0|jobagno_s2|fv1_00ddbcc1d4e4,gpt_d0,jobagno,fv1_00ddbcc1d4e4,decline_wrong,decline_correct,https://jo-bagno.it/serie-acqua/miscelatore-monocomando-lavabo-alto-acqua.html,Altezza bocca erogazione mm 255,
+gpt_d2|inbagno_s2|fv1_690b28ff011c,gpt_d2,inbagno,fv1_690b28ff011c,decline_unverifiable,decline_correct,,,
+qwen|dwelli_s2|fv1_690b28ff011c,qwen,dwelli,fv1_690b28ff011c,decline_unverifiable,decline_correct,https://dwellistore.it/sanitari-sospesi-rak-resort-rimless-saniatri-sospesi-rewc00002-rebi00002-resc00001.html,vaso sospeso bianco (520x360x340),

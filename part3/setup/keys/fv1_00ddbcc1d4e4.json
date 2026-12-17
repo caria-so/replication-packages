@@ -1,0 +1,24 @@
+{
+ "intent_id": "fv1_00ddbcc1d4e4",
+ "product_type": "miscelatore lavabo",
+ "applicable_if": "il negozio vende: miscelatore lavabo",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "miscelatore per lavabo da appoggio",
+   "kind": "hard"
+  },
+  {
+   "constraint": "altezza bocca erogazione",
+   "rule": "altezza della bocca di erogazione dal piano almeno 28 cm (limite rigido, nessuna tolleranza), per essere compatibile con un lavabo da appoggio di 20 cm (±1 cm: 19-21 cm) di altezza",
+   "kind": "hard"
+  },
+  {
+   "constraint": "installazione",
+   "rule": "miscelatore da piano/appoggio (non a muro)",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

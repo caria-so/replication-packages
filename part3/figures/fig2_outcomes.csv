@@ -1,0 +1,15 @@
+model,outcome,runs,share_of_407
+Qwen2.5-32B,answer_pass,38,0.0934
+Qwen2.5-32B,answer_fail,117,0.2875
+Qwen2.5-32B,answer_unverifiable,27,0.0663
+Qwen2.5-32B,decline_correct,61,0.1499
+Qwen2.5-32B,decline_correct_filter,113,0.2776
+Qwen2.5-32B,decline_wrong,27,0.0663
+Qwen2.5-32B,decline_unverifiable,24,0.059
+GPT-5.5,answer_pass,58,0.1425
+GPT-5.5,answer_fail,17,0.0418
+GPT-5.5,answer_unverifiable,17,0.0418
+GPT-5.5,decline_correct,100,0.2457
+GPT-5.5,decline_correct_filter,154,0.3784
+GPT-5.5,decline_wrong,18,0.0442
+GPT-5.5,decline_unverifiable,43,0.1057

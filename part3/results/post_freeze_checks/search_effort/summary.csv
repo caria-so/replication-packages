@@ -1,0 +1,9 @@
+group,runs,searches_min,searches_q1,searches_median,searches_q3,searches_max,searches_mean,runs_with_exactly_1_search,share_exactly_1,search_calls,k_min,k_q1,k_median,k_q3,k_max,share_k10,share_k5
+Qwen2.5-32B: all runs,407,1,1.0,1.0,2.0,9,1.595,288,0.7076,649,5,5.0,5.0,5.0,10,0.0586,0.9414
+GPT-5.5 draw 0: all runs,407,1,4.0,6.0,8.0,12,6.091,37,0.0909,2479,5,10.0,10.0,10.0,10,0.9512,0.0488
+GPT-5.5 draw 1: all runs,42,1,4.0,5.0,8.0,12,5.857,2,0.0476,246,5,10.0,10.0,10.0,10,0.9593,0.0407
+GPT-5.5 draw 2: all runs,42,1,4.0,5.0,7.0,12,5.762,2,0.0476,242,5,10.0,10.0,10.0,10,0.9298,0.0702
+Qwen2.5-32B: never-retrieved pairs only,42,1,1.0,1.0,1.0,2,1.095,38,0.9048,46,5,5.0,5.0,5.0,10,0.0217,0.9783
+Qwen2.5-32B: all other runs (comparison),365,1,1.0,1.0,2.0,9,1.652,250,0.6849,603,5,5.0,5.0,5.0,10,0.0614,0.9386
+GPT-5.5 draw 0: never-retrieved pairs only,11,1,2.5,4.0,7.5,10,4.909,2,0.1818,54,5,5.0,10.0,10.0,10,0.7222,0.2778
+GPT-5.5 draw 0: all other runs (comparison),396,1,4.0,6.0,8.0,12,6.124,35,0.0884,2425,5,10.0,10.0,10.0,10,0.9563,0.0437

@@ -1,0 +1,19 @@
+{
+ "intent_id": "fv1_6eb17dab8134",
+ "product_type": "copriwater",
+ "applicable_if": "il negozio vende: copriwater",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "è un copriwater/sedile WC",
+   "kind": "hard"
+  },
+  {
+   "constraint": "compatibilità",
+   "rule": "compatibile dichiarato con Cesame Aretusina",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

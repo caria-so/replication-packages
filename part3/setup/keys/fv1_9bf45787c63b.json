@@ -1,0 +1,29 @@
+{
+ "intent_id": "fv1_9bf45787c63b",
+ "product_type": "mobile bagno da terra",
+ "applicable_if": "il negozio vende: mobile bagno da terra",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "mobile bagno da terra",
+   "kind": "hard"
+  },
+  {
+   "constraint": "stile",
+   "rule": "stile moderno",
+   "kind": "judgment"
+  },
+  {
+   "constraint": "larghezza",
+   "rule": "larghezza compresa 100-120 cm (intervallo indicato dal richiedente, nessuna tolleranza)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "vasca spostata",
+   "rule": "layout con lavabo spostato lateralmente (disposizione sfalsata, tipo 70+35)",
+   "kind": "soft"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

@@ -1,0 +1,24 @@
+{
+ "intent_id": "fv1_1d5e879bf54a",
+ "product_type": "cassetta di scarico incasso",
+ "applicable_if": "il negozio vende: cassetta di scarico incasso",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "cassetta di scarico da incasso per WC sospeso",
+   "kind": "hard"
+  },
+  {
+   "constraint": "altezza installazione",
+   "rule": "altezza totale di installazione compatibile con controparete alta al massimo 1200 mm (limite rigido, nessuna tolleranza) (6 piastrelle 20 x 20)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "compatibilità WC",
+   "rule": "compatibile dichiarato con Pozzi Ginori Easy 02, OPPURE compatibile con le misure di attacco di tale WC",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

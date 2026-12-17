@@ -1,0 +1,34 @@
+{
+ "intent_id": "fv1_583f02025113",
+ "product_type": "rubinetti bagno",
+ "applicable_if": "il negozio vende: rubinetti bagno",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "rubinetti per lavabo, bidet e vasca a muro",
+   "kind": "hard"
+  },
+  {
+   "constraint": "finitura",
+   "rule": "finitura bronzo (bronzato)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "stile",
+   "rule": "stile classico, adatto a un bagno classico",
+   "kind": "judgment"
+  },
+  {
+   "constraint": "qualità",
+   "rule": "di buona qualità",
+   "kind": "judgment"
+  },
+  {
+   "constraint": "budget",
+   "rule": "prezzo contenuto / non eccessivo",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

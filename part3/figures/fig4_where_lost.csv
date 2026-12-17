@@ -1,0 +1,9 @@
+model,step,pairs,answerable_pairs_without_own_pass
+Qwen2.5-32B,never_retrieved,42,48
+Qwen2.5-32B,retrieved_not_opened,6,48
+Qwen2.5-32B,opened_not_chosen,0,48
+Qwen2.5-32B,chosen_not_passing,0,48
+GPT-5.5,never_retrieved,11,27
+GPT-5.5,retrieved_not_opened,7,27
+GPT-5.5,opened_not_chosen,7,27
+GPT-5.5,chosen_not_passing,2,27

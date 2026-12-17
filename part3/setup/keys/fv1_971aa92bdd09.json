@@ -1,0 +1,29 @@
+{
+ "intent_id": "fv1_971aa92bdd09",
+ "product_type": "vasca da bagno",
+ "applicable_if": "il negozio vende: vasca da bagno",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "è una vasca da bagno",
+   "kind": "hard"
+  },
+  {
+   "constraint": "fondo piatto",
+   "rule": "il fondo della vasca è piatto (non sagomato/inclinato), adatto a stare in piedi per fare la doccia",
+   "kind": "hard"
+  },
+  {
+   "constraint": "forma",
+   "rule": "forma rettangolare, non combinata con lato semicircolare",
+   "kind": "hard"
+  },
+  {
+   "constraint": "lunghezza",
+   "rule": "lunghezza 180 cm (±1 cm: 179-181 cm)",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

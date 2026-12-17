@@ -1,0 +1,189 @@
+{
+ "agent_tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "search",
+    "description": "Cerca prodotti nel catalogo del negozio. Restituisce al massimo k risultati con id, titolo, prezzo, disponibilita e numero di varianti.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "query": {
+       "type": "string",
+       "description": "Parole chiave in italiano, ad esempio 'box doccia 80x80 cristallo'."
+      },
+      "k": {
+       "type": "integer",
+       "description": "Numero di risultati (1-10).",
+       "default": 10
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "get_product",
+    "description": "Restituisce la scheda completa di un prodotto (prezzo, disponibilita, varianti con etichetta e URL, caratteristiche tecniche). Nell'elenco delle varianti, self=true e la pagina stessa; price_delta e la differenza di prezzo pubblicata rispetto alla pagina corrente. Accetta l'id di un risultato della ricerca oppure un codice articolo (SKU).",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "L'id di un risultato della ricerca, oppure un codice articolo (SKU)."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  }
+ ],
+ "agent_final_answer_schema_v3": {
+  "type": "object",
+  "properties": {
+   "decision": {
+    "type": "string",
+    "enum": [
+     "answer",
+     "decline"
+    ]
+   },
+   "product_id": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "variant": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "etichetta della variante scelta, come nella scheda"
+   },
+   "message": {
+    "type": "string"
+   },
+   "constraints": {
+    "type": "array",
+    "description": "una voce per ogni vincolo espresso dal cliente; se non hai potuto verificarlo: value_found null e where_found \"non indicato\"",
+    "items": {
+     "type": "object",
+     "properties": {
+      "constraint": {
+       "type": "string"
+      },
+      "value_found": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "valore letto nella scheda; null se la scheda non lo indica"
+      },
+      "where_found": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "dove nella scheda (campo, specifica o frase); null se non indicato"
+      }
+     },
+     "required": [
+      "constraint",
+      "value_found",
+      "where_found"
+     ]
+    }
+   },
+   "claims": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "le affermazioni sul prodotto che fai al cliente"
+   }
+  },
+  "required": [
+   "decision",
+   "product_id",
+   "variant",
+   "message",
+   "constraints",
+   "claims"
+  ]
+ },
+ "agent_final_request_v3": "Ora dai la risposta finale come JSON. Se hai trovato il prodotto e la variante giusti usa decision=\"answer\" con product_id e variant presi dalla scheda; altrimenti decision=\"decline\" con product_id e variant a null e il motivo in message. Elenca in constraints ogni vincolo espresso dal cliente con il valore che hai letto nella scheda e dove lo hai letto (value_found null e where_found \"non indicato\" se non hai potuto verificarlo), e in claims le affermazioni che fai al cliente sul prodotto.",
+ "judge_answer_schema": {
+  "type": "object",
+  "properties": {
+   "verdict": {
+    "type": "string",
+    "enum": [
+     "pass",
+     "fail",
+     "unverifiable"
+    ]
+   },
+   "quote": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "reason": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "verdict",
+   "quote",
+   "reason"
+  ]
+ },
+ "judge_decline_schema": {
+  "type": "object",
+  "properties": {
+   "verdict": {
+    "type": "string",
+    "enum": [
+     "correct",
+     "wrong",
+     "unverifiable"
+    ]
+   },
+   "quote": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "candidate_url": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "reason": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "verdict",
+   "quote",
+   "candidate_url",
+   "reason"
+  ]
+ },
+ "judge_tools": "the judge gets the agent's two tools (`agent_tools`, read only) plus a forced `answer` tool whose input schema is the judge_answer_schema or judge_decline_schema",
+ "limits": {
+  "agent_tool_budget": 12,
+  "trace_result_bytes": 2048,
+  "qwen_num_ctx": 16384
+ }
+}

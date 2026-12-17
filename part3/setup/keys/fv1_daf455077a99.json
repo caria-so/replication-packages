@@ -1,0 +1,29 @@
+{
+ "intent_id": "fv1_daf455077a99",
+ "product_type": "asta per tenda doccia",
+ "applicable_if": "il negozio vende: asta per tenda doccia",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "È un'asta per tenda doccia",
+   "kind": "hard"
+  },
+  {
+   "constraint": "fissaggio a controsoffitto",
+   "rule": "Deve poter essere fissata a soffitto/controsoffitto (con foratura ammessa)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "fissaggio a parete senza foratura",
+   "rule": "In alternativa, deve poter essere fissata a parete senza foratura",
+   "kind": "hard"
+  },
+  {
+   "constraint": "lunghezza",
+   "rule": "Lunghezza regolabile o fissa che copra circa 1,675 m (1,508-1,843 m, ±10%)",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

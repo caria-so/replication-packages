@@ -1,0 +1,19 @@
+{
+ "intent_id": "fv1_42984decf3fc",
+ "product_type": "cassetta incasso WC",
+ "applicable_if": "il negozio vende: cassetta incasso WC",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "cassetta di scarico per WC da incasso a parete",
+   "kind": "hard"
+  },
+  {
+   "constraint": "profondità ridotta",
+   "rule": "profondità ridotta, compatibile con parete di spessore al massimo 8 cm (limite rigido, nessuna tolleranza) (intonaco compreso)",
+   "kind": "hard"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

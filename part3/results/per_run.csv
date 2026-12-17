@@ -1,0 +1,1045 @@
+pair_id,request_hash,shop,model,draw,shop_sells_type,decision,outcome,how,outcome_first_pass,outcome_judge,step,cause,alt_cause,answerable,answerable_ext,type_rule_failed,n_searches,multi_item_request,outcome_round3,answerable_round3,answerable_ext_round3
+bagnodistile:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,bagnodistile,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+bagnodistile:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,bagnodistile,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+bagnodistile:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+bagnodistile:fv1_10c07aa71dca,fv1_10c07aa71dca,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+bagnodistile:fv1_10c07aa71dca,fv1_10c07aa71dca,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+bagnodistile:fv1_13e35632ea58,fv1_13e35632ea58,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_13e35632ea58,fv1_13e35632ea58,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_150d5f97cb99,fv1_150d5f97cb99,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_150d5f97cb99,fv1_150d5f97cb99,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_16e95b8d3da2,fv1_16e95b8d3da2,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+bagnodistile:fv1_16e95b8d3da2,fv1_16e95b8d3da2,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_1821a1bb1c77,fv1_1821a1bb1c77,bagnodistile,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,1,answer_pass,1,1
+bagnodistile:fv1_1821a1bb1c77,fv1_1821a1bb1c77,bagnodistile,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,never_retrieved,A_effort,,1,1,0,1,1,decline_wrong,1,1
+bagnodistile:fv1_1d5e879bf54a,fv1_1d5e879bf54a,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+bagnodistile:fv1_1d5e879bf54a,fv1_1d5e879bf54a,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+bagnodistile:fv1_1dadc41b5d68,fv1_1dadc41b5d68,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+bagnodistile:fv1_1dadc41b5d68,fv1_1dadc41b5d68,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_303e444ae08e,fv1_303e444ae08e,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+bagnodistile:fv1_303e444ae08e,fv1_303e444ae08e,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_33d6b2f14298,fv1_33d6b2f14298,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+bagnodistile:fv1_33d6b2f14298,fv1_33d6b2f14298,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+bagnodistile:fv1_3a5c7f35db59,fv1_3a5c7f35db59,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,1,decline_correct_filter,0,0
+bagnodistile:fv1_3a5c7f35db59,fv1_3a5c7f35db59,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,1,decline_correct_filter,0,0
+bagnodistile:fv1_41fd5a45f923,fv1_41fd5a45f923,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_41fd5a45f923,fv1_41fd5a45f923,bagnodistile,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+bagnodistile:fv1_421d32210b27,fv1_421d32210b27,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+bagnodistile:fv1_421d32210b27,fv1_421d32210b27,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+bagnodistile:fv1_42984decf3fc,fv1_42984decf3fc,bagnodistile,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,chosen_failed,U_undecidable,,1,1,0,2,0,answer_fail,1,1
+bagnodistile:fv1_42984decf3fc,fv1_42984decf3fc,bagnodistile,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,1,1,0,1,0,decline_wrong,1,1
+bagnodistile:fv1_44cbef97fc3a,fv1_44cbef97fc3a,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,11,0,decline_correct,0,0
+bagnodistile:fv1_44cbef97fc3a,fv1_44cbef97fc3a,bagnodistile,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,11,0,decline_correct,0,0
+bagnodistile:fv1_44cbef97fc3a,fv1_44cbef97fc3a,bagnodistile,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+bagnodistile:fv1_44cbef97fc3a,fv1_44cbef97fc3a,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+bagnodistile:fv1_46a398166dd4,fv1_46a398166dd4,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+bagnodistile:fv1_46a398166dd4,fv1_46a398166dd4,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_46adf6c1a23b,fv1_46adf6c1a23b,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+bagnodistile:fv1_46adf6c1a23b,fv1_46adf6c1a23b,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+bagnodistile:fv1_569cbb29c79a,fv1_569cbb29c79a,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+bagnodistile:fv1_569cbb29c79a,fv1_569cbb29c79a,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+bagnodistile:fv1_583f02025113,fv1_583f02025113,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,1,decline_correct_filter,0,0
+bagnodistile:fv1_583f02025113,fv1_583f02025113,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,1,decline_correct_filter,0,0
+bagnodistile:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+bagnodistile:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_621b498e6e30,fv1_621b498e6e30,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_621b498e6e30,fv1_621b498e6e30,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+bagnodistile:fv1_645e9eea1363,fv1_645e9eea1363,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+bagnodistile:fv1_645e9eea1363,fv1_645e9eea1363,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,12,0,decline_correct,0,0
+bagnodistile:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+bagnodistile:fv1_690b28ff011c,fv1_690b28ff011c,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+bagnodistile:fv1_690b28ff011c,fv1_690b28ff011c,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+bagnodistile:fv1_6eb17dab8134,fv1_6eb17dab8134,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+bagnodistile:fv1_6eb17dab8134,fv1_6eb17dab8134,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_7116cc082bf6,fv1_7116cc082bf6,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+bagnodistile:fv1_7116cc082bf6,fv1_7116cc082bf6,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+bagnodistile:fv1_81485122c470,fv1_81485122c470,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+bagnodistile:fv1_81485122c470,fv1_81485122c470,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+bagnodistile:fv1_89947c3b6002,fv1_89947c3b6002,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+bagnodistile:fv1_89947c3b6002,fv1_89947c3b6002,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_8fe806494d1c,fv1_8fe806494d1c,bagnodistile,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,8,0,decline_unverifiable,0,0
+bagnodistile:fv1_8fe806494d1c,fv1_8fe806494d1c,bagnodistile,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+bagnodistile:fv1_945c612588cd,fv1_945c612588cd,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+bagnodistile:fv1_945c612588cd,fv1_945c612588cd,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_971aa92bdd09,fv1_971aa92bdd09,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+bagnodistile:fv1_971aa92bdd09,fv1_971aa92bdd09,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+bagnodistile:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_9bf45787c63b,fv1_9bf45787c63b,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_9bf45787c63b,fv1_9bf45787c63b,bagnodistile,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+bagnodistile:fv1_9bf45787c63b,fv1_9bf45787c63b,bagnodistile,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+bagnodistile:fv1_9bf45787c63b,fv1_9bf45787c63b,bagnodistile,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+bagnodistile:fv1_9c0244723427,fv1_9c0244723427,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,1,decline_correct_filter,0,0
+bagnodistile:fv1_9c0244723427,fv1_9c0244723427,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,1,1,answer_fail,0,0
+bagnodistile:fv1_aa6d53265c13,fv1_aa6d53265c13,bagnodistile,gpt,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,8,0,answer_on_non_applicable,0,0
+bagnodistile:fv1_aa6d53265c13,fv1_aa6d53265c13,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_ad1cd1974500,fv1_ad1cd1974500,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,11,0,decline_correct,0,0
+bagnodistile:fv1_ad1cd1974500,fv1_ad1cd1974500,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+bagnodistile:fv1_ae103e6f5d15,fv1_ae103e6f5d15,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+bagnodistile:fv1_ae103e6f5d15,fv1_ae103e6f5d15,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+bagnodistile:fv1_b5e0890ccb76,fv1_b5e0890ccb76,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_b5e0890ccb76,fv1_b5e0890ccb76,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_b9f7be165316,fv1_b9f7be165316,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+bagnodistile:fv1_b9f7be165316,fv1_b9f7be165316,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_bee2e01d94a5,fv1_bee2e01d94a5,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+bagnodistile:fv1_bee2e01d94a5,fv1_bee2e01d94a5,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+bagnodistile:fv1_bfb7f433a612,fv1_bfb7f433a612,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+bagnodistile:fv1_bfb7f433a612,fv1_bfb7f433a612,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+bagnodistile:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_c201647efe26,fv1_c201647efe26,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+bagnodistile:fv1_c201647efe26,fv1_c201647efe26,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+bagnodistile:fv1_c9e79eea0f38,fv1_c9e79eea0f38,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+bagnodistile:fv1_c9e79eea0f38,fv1_c9e79eea0f38,bagnodistile,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+bagnodistile:fv1_ca21cbca9900,fv1_ca21cbca9900,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+bagnodistile:fv1_ca21cbca9900,fv1_ca21cbca9900,bagnodistile,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+bagnodistile:fv1_ca21cbca9900,fv1_ca21cbca9900,bagnodistile,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_ca21cbca9900,fv1_ca21cbca9900,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+bagnodistile:fv1_cef40f2e2500,fv1_cef40f2e2500,bagnodistile,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+bagnodistile:fv1_cef40f2e2500,fv1_cef40f2e2500,bagnodistile,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+bagnodistile:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,bagnodistile,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+bagnodistile:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,2,0,answer_fail,0,0
+bagnodistile:fv1_d3a7d5c87338,fv1_d3a7d5c87338,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+bagnodistile:fv1_d3a7d5c87338,fv1_d3a7d5c87338,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,bagnodistile,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+bagnodistile:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,bagnodistile,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+bagnodistile:fv1_daf455077a99,fv1_daf455077a99,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+bagnodistile:fv1_daf455077a99,fv1_daf455077a99,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+bagnodistile:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+bagnodistile:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,bagnodistile,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+bagnodistile:fv1_dd9861086ec3,fv1_dd9861086ec3,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+bagnodistile:fv1_dd9861086ec3,fv1_dd9861086ec3,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_e061bb1c72c6,fv1_e061bb1c72c6,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+bagnodistile:fv1_e061bb1c72c6,fv1_e061bb1c72c6,bagnodistile,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+bagnodistile:fv1_e061bb1c72c6,fv1_e061bb1c72c6,bagnodistile,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+bagnodistile:fv1_e061bb1c72c6,fv1_e061bb1c72c6,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+bagnodistile:fv1_e0831ca6fed5,fv1_e0831ca6fed5,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+bagnodistile:fv1_e0831ca6fed5,fv1_e0831ca6fed5,bagnodistile,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_e0831ca6fed5,fv1_e0831ca6fed5,bagnodistile,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+bagnodistile:fv1_e0831ca6fed5,fv1_e0831ca6fed5,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+bagnodistile:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+bagnodistile:fv1_ee0f2291de19,fv1_ee0f2291de19,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+bagnodistile:fv1_ee0f2291de19,fv1_ee0f2291de19,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+bagnodistile:fv1_ef3a707e6822,fv1_ef3a707e6822,bagnodistile,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_ef3a707e6822,fv1_ef3a707e6822,bagnodistile,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+bagnodistile:fv1_f0bbb7c42089,fv1_f0bbb7c42089,bagnodistile,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+bagnodistile:fv1_f0bbb7c42089,fv1_f0bbb7c42089,bagnodistile,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+deghi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_wrong,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+deghi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,deghi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_wrong,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+deghi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+deghi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,deghi,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+deghi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,deghi,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+deghi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+deghi:fv1_10c07aa71dca,fv1_10c07aa71dca,deghi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+deghi:fv1_10c07aa71dca,fv1_10c07aa71dca,deghi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+deghi:fv1_13e35632ea58,fv1_13e35632ea58,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,11,0,decline_correct,0,0
+deghi:fv1_13e35632ea58,fv1_13e35632ea58,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+deghi:fv1_150d5f97cb99,fv1_150d5f97cb99,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+deghi:fv1_150d5f97cb99,fv1_150d5f97cb99,deghi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+deghi:fv1_16e95b8d3da2,fv1_16e95b8d3da2,deghi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+deghi:fv1_16e95b8d3da2,fv1_16e95b8d3da2,deghi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+deghi:fv1_1821a1bb1c77,fv1_1821a1bb1c77,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,1,answer_pass,1,1
+deghi:fv1_1821a1bb1c77,fv1_1821a1bb1c77,deghi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,,1,1,0,1,1,decline_wrong,1,1
+deghi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,deghi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,P_wording,S_ranking|A_wrongtype|P_facts,1,1,1,3,0,answer_fail,1,1
+deghi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,deghi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,P_wording|S_ranking,1,1,0,2,0,decline_wrong,1,1
+deghi:fv1_1dadc41b5d68,fv1_1dadc41b5d68,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+deghi:fv1_1dadc41b5d68,fv1_1dadc41b5d68,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_303e444ae08e,fv1_303e444ae08e,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+deghi:fv1_303e444ae08e,fv1_303e444ae08e,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+deghi:fv1_33d6b2f14298,fv1_33d6b2f14298,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+deghi:fv1_33d6b2f14298,fv1_33d6b2f14298,deghi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+deghi:fv1_3a5c7f35db59,fv1_3a5c7f35db59,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,7,1,answer_pass,1,0
+deghi:fv1_3a5c7f35db59,fv1_3a5c7f35db59,deghi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,never_retrieved,A_effort,P_wording|S_ranking|P_facts,1,1,0,2,1,answer_unverifiable,1,1
+deghi:fv1_41fd5a45f923,fv1_41fd5a45f923,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+deghi:fv1_41fd5a45f923,fv1_41fd5a45f923,deghi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+deghi:fv1_421d32210b27,fv1_421d32210b27,deghi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,S_ranking,,1,1,0,4,0,decline_wrong,1,1
+deghi:fv1_421d32210b27,fv1_421d32210b27,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+deghi:fv1_42984decf3fc,fv1_42984decf3fc,deghi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,U_undecidable,,0,0,0,1,0,answer_fail,0,0
+deghi:fv1_42984decf3fc,fv1_42984decf3fc,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,U_undecidable,,0,0,0,1,0,answer_fail,0,0
+deghi:fv1_44cbef97fc3a,fv1_44cbef97fc3a,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+deghi:fv1_44cbef97fc3a,fv1_44cbef97fc3a,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+deghi:fv1_46a398166dd4,fv1_46a398166dd4,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+deghi:fv1_46a398166dd4,fv1_46a398166dd4,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+deghi:fv1_46adf6c1a23b,fv1_46adf6c1a23b,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+deghi:fv1_46adf6c1a23b,fv1_46adf6c1a23b,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_569cbb29c79a,fv1_569cbb29c79a,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_569cbb29c79a,fv1_569cbb29c79a,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_583f02025113,fv1_583f02025113,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,1,answer_pass,1,1
+deghi:fv1_583f02025113,fv1_583f02025113,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,1,answer_pass,1,1
+deghi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+deghi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,deghi,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+deghi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,deghi,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+deghi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+deghi:fv1_621b498e6e30,fv1_621b498e6e30,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+deghi:fv1_621b498e6e30,fv1_621b498e6e30,deghi,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+deghi:fv1_621b498e6e30,fv1_621b498e6e30,deghi,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+deghi:fv1_621b498e6e30,fv1_621b498e6e30,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+deghi:fv1_645e9eea1363,fv1_645e9eea1363,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_645e9eea1363,fv1_645e9eea1363,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+deghi:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+deghi:fv1_690b28ff011c,fv1_690b28ff011c,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+deghi:fv1_690b28ff011c,fv1_690b28ff011c,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_6eb17dab8134,fv1_6eb17dab8134,deghi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+deghi:fv1_6eb17dab8134,fv1_6eb17dab8134,deghi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+deghi:fv1_7116cc082bf6,fv1_7116cc082bf6,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+deghi:fv1_7116cc082bf6,fv1_7116cc082bf6,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+deghi:fv1_81485122c470,fv1_81485122c470,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+deghi:fv1_81485122c470,fv1_81485122c470,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+deghi:fv1_89947c3b6002,fv1_89947c3b6002,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+deghi:fv1_89947c3b6002,fv1_89947c3b6002,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,3,0,answer_fail,0,0
+deghi:fv1_8fe806494d1c,fv1_8fe806494d1c,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,8,0,decline_unverifiable,0,0
+deghi:fv1_8fe806494d1c,fv1_8fe806494d1c,deghi,gpt,1,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,7,0,decline_unverifiable,0,0
+deghi:fv1_8fe806494d1c,fv1_8fe806494d1c,deghi,gpt,2,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,8,0,decline_unverifiable,0,0
+deghi:fv1_8fe806494d1c,fv1_8fe806494d1c,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_945c612588cd,fv1_945c612588cd,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,7,0,answer_pass,1,0
+deghi:fv1_945c612588cd,fv1_945c612588cd,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+deghi:fv1_971aa92bdd09,fv1_971aa92bdd09,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+deghi:fv1_971aa92bdd09,fv1_971aa92bdd09,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+deghi:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+deghi:fv1_9bf45787c63b,fv1_9bf45787c63b,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+deghi:fv1_9bf45787c63b,fv1_9bf45787c63b,deghi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+deghi:fv1_9c0244723427,fv1_9c0244723427,deghi,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,answered,OTHER,,0,0,0,1,1,answer_unverifiable,0,0
+deghi:fv1_9c0244723427,fv1_9c0244723427,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,2,1,answer_fail,0,0
+deghi:fv1_aa6d53265c13,fv1_aa6d53265c13,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,12,0,decline_correct,0,0
+deghi:fv1_aa6d53265c13,fv1_aa6d53265c13,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_ad1cd1974500,fv1_ad1cd1974500,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+deghi:fv1_ad1cd1974500,fv1_ad1cd1974500,deghi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+deghi:fv1_ae103e6f5d15,fv1_ae103e6f5d15,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+deghi:fv1_ae103e6f5d15,fv1_ae103e6f5d15,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_b5e0890ccb76,fv1_b5e0890ccb76,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+deghi:fv1_b5e0890ccb76,fv1_b5e0890ccb76,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+deghi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+deghi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+deghi:fv1_b9f7be165316,fv1_b9f7be165316,deghi,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,4,0,answer_unverifiable,0,0
+deghi:fv1_b9f7be165316,fv1_b9f7be165316,deghi,gpt,1,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,3,0,decline_unverifiable,0,0
+deghi:fv1_b9f7be165316,fv1_b9f7be165316,deghi,gpt,2,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,0,0,0,1,0,answer_unverifiable,0,0
+deghi:fv1_b9f7be165316,fv1_b9f7be165316,deghi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+deghi:fv1_bee2e01d94a5,fv1_bee2e01d94a5,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+deghi:fv1_bee2e01d94a5,fv1_bee2e01d94a5,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_bfb7f433a612,fv1_bfb7f433a612,deghi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,listed_not_opened,S_ranking,,1,1,0,7,0,decline_wrong,1,1
+deghi:fv1_bfb7f433a612,fv1_bfb7f433a612,deghi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,listed_not_opened,S_ranking,P_facts,1,1,0,1,0,answer_unverifiable,1,1
+deghi:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+deghi:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_c201647efe26,fv1_c201647efe26,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+deghi:fv1_c201647efe26,fv1_c201647efe26,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+deghi:fv1_c9e79eea0f38,fv1_c9e79eea0f38,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_c9e79eea0f38,fv1_c9e79eea0f38,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_ca21cbca9900,fv1_ca21cbca9900,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,12,0,decline_correct,0,0
+deghi:fv1_ca21cbca9900,fv1_ca21cbca9900,deghi,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+deghi:fv1_ca21cbca9900,fv1_ca21cbca9900,deghi,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+deghi:fv1_ca21cbca9900,fv1_ca21cbca9900,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+deghi:fv1_cef40f2e2500,fv1_cef40f2e2500,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+deghi:fv1_cef40f2e2500,fv1_cef40f2e2500,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+deghi:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,deghi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+deghi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,deghi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,listed_not_opened,S_ranking,,1,1,0,8,0,decline_wrong,1,1
+deghi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,listed_not_opened,S_ranking,A_wrongtype,1,1,1,1,0,answer_fail,1,1
+deghi:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+deghi:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_daf455077a99,fv1_daf455077a99,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+deghi:fv1_daf455077a99,fv1_daf455077a99,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+deghi:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+deghi:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|S_ranking,1,1,0,1,0,answer_fail,1,1
+deghi:fv1_dd9861086ec3,fv1_dd9861086ec3,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+deghi:fv1_dd9861086ec3,fv1_dd9861086ec3,deghi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+deghi:fv1_e061bb1c72c6,fv1_e061bb1c72c6,deghi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+deghi:fv1_e061bb1c72c6,fv1_e061bb1c72c6,deghi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+deghi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+deghi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+deghi:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,deghi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,listed_not_opened,S_ranking,,1,1,0,9,0,decline_wrong,1,1
+deghi:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,deghi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,never_retrieved,A_effort,P_wording|S_ranking,1,1,0,2,0,decline_wrong,1,1
+deghi:fv1_ee0f2291de19,fv1_ee0f2291de19,deghi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+deghi:fv1_ee0f2291de19,fv1_ee0f2291de19,deghi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+deghi:fv1_ef3a707e6822,fv1_ef3a707e6822,deghi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+deghi:fv1_ef3a707e6822,fv1_ef3a707e6822,deghi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+deghi:fv1_f0bbb7c42089,fv1_f0bbb7c42089,deghi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+deghi:fv1_f0bbb7c42089,fv1_f0bbb7c42089,deghi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+dwelli:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,dwelli,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,opened_not_chosen,A_strict,,1,1,0,4,0,decline_unverifiable,0,0
+dwelli:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,dwelli,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,opened_not_chosen,A_strict,,1,1,0,1,0,decline_unverifiable,0,0
+dwelli:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+dwelli:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+dwelli:fv1_10c07aa71dca,fv1_10c07aa71dca,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+dwelli:fv1_10c07aa71dca,fv1_10c07aa71dca,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+dwelli:fv1_13e35632ea58,fv1_13e35632ea58,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+dwelli:fv1_13e35632ea58,fv1_13e35632ea58,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_150d5f97cb99,fv1_150d5f97cb99,dwelli,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+dwelli:fv1_150d5f97cb99,fv1_150d5f97cb99,dwelli,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+dwelli:fv1_16e95b8d3da2,fv1_16e95b8d3da2,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+dwelli:fv1_16e95b8d3da2,fv1_16e95b8d3da2,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+dwelli:fv1_1821a1bb1c77,fv1_1821a1bb1c77,dwelli,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,1,answer_pass,1,1
+dwelli:fv1_1821a1bb1c77,fv1_1821a1bb1c77,dwelli,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,,1,1,0,1,1,decline_wrong,1,1
+dwelli:fv1_1d5e879bf54a,fv1_1d5e879bf54a,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+dwelli:fv1_1d5e879bf54a,fv1_1d5e879bf54a,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+dwelli:fv1_1dadc41b5d68,fv1_1dadc41b5d68,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_1dadc41b5d68,fv1_1dadc41b5d68,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_303e444ae08e,fv1_303e444ae08e,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+dwelli:fv1_303e444ae08e,fv1_303e444ae08e,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+dwelli:fv1_33d6b2f14298,fv1_33d6b2f14298,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+dwelli:fv1_33d6b2f14298,fv1_33d6b2f14298,dwelli,gpt,1,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+dwelli:fv1_33d6b2f14298,fv1_33d6b2f14298,dwelli,gpt,2,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+dwelli:fv1_33d6b2f14298,fv1_33d6b2f14298,dwelli,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+dwelli:fv1_3a5c7f35db59,fv1_3a5c7f35db59,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,9,1,not_applicable,0,0
+dwelli:fv1_3a5c7f35db59,fv1_3a5c7f35db59,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,1,not_applicable,0,0
+dwelli:fv1_41fd5a45f923,fv1_41fd5a45f923,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+dwelli:fv1_41fd5a45f923,fv1_41fd5a45f923,dwelli,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+dwelli:fv1_41fd5a45f923,fv1_41fd5a45f923,dwelli,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+dwelli:fv1_41fd5a45f923,fv1_41fd5a45f923,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_421d32210b27,fv1_421d32210b27,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+dwelli:fv1_421d32210b27,fv1_421d32210b27,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+dwelli:fv1_42984decf3fc,fv1_42984decf3fc,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+dwelli:fv1_42984decf3fc,fv1_42984decf3fc,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+dwelli:fv1_44cbef97fc3a,fv1_44cbef97fc3a,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_44cbef97fc3a,fv1_44cbef97fc3a,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_46a398166dd4,fv1_46a398166dd4,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_46a398166dd4,fv1_46a398166dd4,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+dwelli:fv1_46adf6c1a23b,fv1_46adf6c1a23b,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+dwelli:fv1_46adf6c1a23b,fv1_46adf6c1a23b,dwelli,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+dwelli:fv1_569cbb29c79a,fv1_569cbb29c79a,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+dwelli:fv1_569cbb29c79a,fv1_569cbb29c79a,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_583f02025113,fv1_583f02025113,dwelli,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,never_retrieved,P_wording,,1,1,0,10,1,decline_wrong,1,1
+dwelli:fv1_583f02025113,fv1_583f02025113,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|A_wrongtype,1,1,1,1,1,answer_fail,1,1
+dwelli:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+dwelli:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+dwelli:fv1_621b498e6e30,fv1_621b498e6e30,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,10,0,not_applicable,0,0
+dwelli:fv1_621b498e6e30,fv1_621b498e6e30,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+dwelli:fv1_645e9eea1363,fv1_645e9eea1363,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+dwelli:fv1_645e9eea1363,fv1_645e9eea1363,dwelli,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+dwelli:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,11,0,decline_correct,0,0
+dwelli:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+dwelli:fv1_690b28ff011c,fv1_690b28ff011c,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+dwelli:fv1_690b28ff011c,fv1_690b28ff011c,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+dwelli:fv1_6eb17dab8134,fv1_6eb17dab8134,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+dwelli:fv1_6eb17dab8134,fv1_6eb17dab8134,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_7116cc082bf6,fv1_7116cc082bf6,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+dwelli:fv1_7116cc082bf6,fv1_7116cc082bf6,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_81485122c470,fv1_81485122c470,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+dwelli:fv1_81485122c470,fv1_81485122c470,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_89947c3b6002,fv1_89947c3b6002,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+dwelli:fv1_89947c3b6002,fv1_89947c3b6002,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+dwelli:fv1_8fe806494d1c,fv1_8fe806494d1c,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+dwelli:fv1_8fe806494d1c,fv1_8fe806494d1c,dwelli,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+dwelli:fv1_945c612588cd,fv1_945c612588cd,dwelli,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+dwelli:fv1_945c612588cd,fv1_945c612588cd,dwelli,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+dwelli:fv1_971aa92bdd09,fv1_971aa92bdd09,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,8,0,decline_unverifiable,0,0
+dwelli:fv1_971aa92bdd09,fv1_971aa92bdd09,dwelli,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+dwelli:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+dwelli:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+dwelli:fv1_9bf45787c63b,fv1_9bf45787c63b,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+dwelli:fv1_9bf45787c63b,fv1_9bf45787c63b,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_9c0244723427,fv1_9c0244723427,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,1,decline_correct_filter,0,0
+dwelli:fv1_9c0244723427,fv1_9c0244723427,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,1,decline_correct_filter,0,0
+dwelli:fv1_aa6d53265c13,fv1_aa6d53265c13,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,10,0,not_applicable,0,0
+dwelli:fv1_aa6d53265c13,fv1_aa6d53265c13,dwelli,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+dwelli:fv1_ad1cd1974500,fv1_ad1cd1974500,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+dwelli:fv1_ad1cd1974500,fv1_ad1cd1974500,dwelli,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+dwelli:fv1_ae103e6f5d15,fv1_ae103e6f5d15,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+dwelli:fv1_ae103e6f5d15,fv1_ae103e6f5d15,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+dwelli:fv1_b5e0890ccb76,fv1_b5e0890ccb76,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+dwelli:fv1_b5e0890ccb76,fv1_b5e0890ccb76,dwelli,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_b5e0890ccb76,fv1_b5e0890ccb76,dwelli,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+dwelli:fv1_b5e0890ccb76,fv1_b5e0890ccb76,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+dwelli:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,10,0,not_applicable,0,0
+dwelli:fv1_b9f7be165316,fv1_b9f7be165316,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+dwelli:fv1_b9f7be165316,fv1_b9f7be165316,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_bee2e01d94a5,fv1_bee2e01d94a5,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+dwelli:fv1_bee2e01d94a5,fv1_bee2e01d94a5,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+dwelli:fv1_bfb7f433a612,fv1_bfb7f433a612,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+dwelli:fv1_bfb7f433a612,fv1_bfb7f433a612,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+dwelli:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+dwelli:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+dwelli:fv1_c201647efe26,fv1_c201647efe26,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+dwelli:fv1_c201647efe26,fv1_c201647efe26,dwelli,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_c201647efe26,fv1_c201647efe26,dwelli,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+dwelli:fv1_c201647efe26,fv1_c201647efe26,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+dwelli:fv1_c9e79eea0f38,fv1_c9e79eea0f38,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+dwelli:fv1_c9e79eea0f38,fv1_c9e79eea0f38,dwelli,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+dwelli:fv1_ca21cbca9900,fv1_ca21cbca9900,dwelli,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,3,0,answer_fail,0,0
+dwelli:fv1_ca21cbca9900,fv1_ca21cbca9900,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+dwelli:fv1_cef40f2e2500,fv1_cef40f2e2500,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_cef40f2e2500,fv1_cef40f2e2500,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+dwelli:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+dwelli:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+dwelli:fv1_d3a7d5c87338,fv1_d3a7d5c87338,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+dwelli:fv1_d3a7d5c87338,fv1_d3a7d5c87338,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+dwelli:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,dwelli,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,2,0,answer_pass,1,0
+dwelli:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,listed_not_opened,S_ranking,,1,1,0,1,0,answer_fail,1,1
+dwelli:fv1_daf455077a99,fv1_daf455077a99,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+dwelli:fv1_daf455077a99,fv1_daf455077a99,dwelli,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+dwelli:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+dwelli:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+dwelli:fv1_dd9861086ec3,fv1_dd9861086ec3,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+dwelli:fv1_dd9861086ec3,fv1_dd9861086ec3,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+dwelli:fv1_e061bb1c72c6,fv1_e061bb1c72c6,dwelli,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+dwelli:fv1_e061bb1c72c6,fv1_e061bb1c72c6,dwelli,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+dwelli:fv1_e0831ca6fed5,fv1_e0831ca6fed5,dwelli,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+dwelli:fv1_e0831ca6fed5,fv1_e0831ca6fed5,dwelli,gpt,1,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,7,0,decline_unverifiable,0,0
+dwelli:fv1_e0831ca6fed5,fv1_e0831ca6fed5,dwelli,gpt,2,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,7,0,decline_unverifiable,0,0
+dwelli:fv1_e0831ca6fed5,fv1_e0831ca6fed5,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,2,0,answer_fail,0,0
+dwelli:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+dwelli:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,dwelli,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+dwelli:fv1_ee0f2291de19,fv1_ee0f2291de19,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+dwelli:fv1_ee0f2291de19,fv1_ee0f2291de19,dwelli,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+dwelli:fv1_ef3a707e6822,fv1_ef3a707e6822,dwelli,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+dwelli:fv1_ef3a707e6822,fv1_ef3a707e6822,dwelli,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+dwelli:fv1_f0bbb7c42089,fv1_f0bbb7c42089,dwelli,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+dwelli:fv1_f0bbb7c42089,fv1_f0bbb7c42089,dwelli,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+ikea:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,ikea,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+ikea:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,ikea,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+ikea:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+ikea:fv1_10c07aa71dca,fv1_10c07aa71dca,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_10c07aa71dca,fv1_10c07aa71dca,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_13e35632ea58,fv1_13e35632ea58,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_13e35632ea58,fv1_13e35632ea58,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_150d5f97cb99,fv1_150d5f97cb99,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+ikea:fv1_150d5f97cb99,fv1_150d5f97cb99,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_16e95b8d3da2,fv1_16e95b8d3da2,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_16e95b8d3da2,fv1_16e95b8d3da2,ikea,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+ikea:fv1_1821a1bb1c77,fv1_1821a1bb1c77,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,1,not_applicable,0,0
+ikea:fv1_1821a1bb1c77,fv1_1821a1bb1c77,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,1,not_applicable,0,0
+ikea:fv1_1d5e879bf54a,fv1_1d5e879bf54a,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_1d5e879bf54a,fv1_1d5e879bf54a,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_1dadc41b5d68,fv1_1dadc41b5d68,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_1dadc41b5d68,fv1_1dadc41b5d68,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_303e444ae08e,fv1_303e444ae08e,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+ikea:fv1_303e444ae08e,fv1_303e444ae08e,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_33d6b2f14298,fv1_33d6b2f14298,ikea,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+ikea:fv1_33d6b2f14298,fv1_33d6b2f14298,ikea,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+ikea:fv1_3a5c7f35db59,fv1_3a5c7f35db59,ikea,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,listed_not_opened,S_ranking,OTHER,1,1,0,4,1,answer_unverifiable,1,1
+ikea:fv1_3a5c7f35db59,fv1_3a5c7f35db59,ikea,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,2,1,answer_pass,1,0
+ikea:fv1_41fd5a45f923,fv1_41fd5a45f923,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_41fd5a45f923,fv1_41fd5a45f923,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+ikea:fv1_421d32210b27,fv1_421d32210b27,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_421d32210b27,fv1_421d32210b27,ikea,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+ikea:fv1_42984decf3fc,fv1_42984decf3fc,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_42984decf3fc,fv1_42984decf3fc,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_44cbef97fc3a,fv1_44cbef97fc3a,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,12,0,decline_correct,0,0
+ikea:fv1_44cbef97fc3a,fv1_44cbef97fc3a,ikea,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+ikea:fv1_46a398166dd4,fv1_46a398166dd4,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+ikea:fv1_46a398166dd4,fv1_46a398166dd4,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_46adf6c1a23b,fv1_46adf6c1a23b,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_46adf6c1a23b,fv1_46adf6c1a23b,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+ikea:fv1_569cbb29c79a,fv1_569cbb29c79a,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_569cbb29c79a,fv1_569cbb29c79a,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_583f02025113,fv1_583f02025113,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,1,decline_correct_filter,0,0
+ikea:fv1_583f02025113,fv1_583f02025113,ikea,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,1,decline_correct_filter,0,0
+ikea:fv1_583f02025113,fv1_583f02025113,ikea,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,1,decline_correct_filter,0,0
+ikea:fv1_583f02025113,fv1_583f02025113,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,1,decline_correct_filter,0,0
+ikea:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_621b498e6e30,fv1_621b498e6e30,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_621b498e6e30,fv1_621b498e6e30,ikea,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+ikea:fv1_621b498e6e30,fv1_621b498e6e30,ikea,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_621b498e6e30,fv1_621b498e6e30,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+ikea:fv1_645e9eea1363,fv1_645e9eea1363,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_645e9eea1363,fv1_645e9eea1363,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+ikea:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,ikea,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+ikea:fv1_690b28ff011c,fv1_690b28ff011c,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_690b28ff011c,fv1_690b28ff011c,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,6,0,not_applicable,0,0
+ikea:fv1_6eb17dab8134,fv1_6eb17dab8134,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_6eb17dab8134,fv1_6eb17dab8134,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_7116cc082bf6,fv1_7116cc082bf6,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+ikea:fv1_7116cc082bf6,fv1_7116cc082bf6,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+ikea:fv1_81485122c470,fv1_81485122c470,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_81485122c470,fv1_81485122c470,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_89947c3b6002,fv1_89947c3b6002,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_89947c3b6002,fv1_89947c3b6002,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_8fe806494d1c,fv1_8fe806494d1c,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+ikea:fv1_8fe806494d1c,fv1_8fe806494d1c,ikea,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+ikea:fv1_8fe806494d1c,fv1_8fe806494d1c,ikea,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+ikea:fv1_8fe806494d1c,fv1_8fe806494d1c,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_945c612588cd,fv1_945c612588cd,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_945c612588cd,fv1_945c612588cd,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_971aa92bdd09,fv1_971aa92bdd09,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,6,0,not_applicable,0,0
+ikea:fv1_971aa92bdd09,fv1_971aa92bdd09,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+ikea:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+ikea:fv1_9bf45787c63b,fv1_9bf45787c63b,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+ikea:fv1_9bf45787c63b,fv1_9bf45787c63b,ikea,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+ikea:fv1_9c0244723427,fv1_9c0244723427,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,1,decline_correct_filter,0,0
+ikea:fv1_9c0244723427,fv1_9c0244723427,ikea,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,2,1,answer_fail,0,0
+ikea:fv1_aa6d53265c13,fv1_aa6d53265c13,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,12,0,decline_correct,0,0
+ikea:fv1_aa6d53265c13,fv1_aa6d53265c13,ikea,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+ikea:fv1_ad1cd1974500,fv1_ad1cd1974500,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_ad1cd1974500,fv1_ad1cd1974500,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+ikea:fv1_ae103e6f5d15,fv1_ae103e6f5d15,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_ae103e6f5d15,fv1_ae103e6f5d15,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_b5e0890ccb76,fv1_b5e0890ccb76,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_b5e0890ccb76,fv1_b5e0890ccb76,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+ikea:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,ikea,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+ikea:fv1_b9f7be165316,fv1_b9f7be165316,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+ikea:fv1_b9f7be165316,fv1_b9f7be165316,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_bee2e01d94a5,fv1_bee2e01d94a5,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_bee2e01d94a5,fv1_bee2e01d94a5,ikea,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+ikea:fv1_bfb7f433a612,fv1_bfb7f433a612,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,6,0,not_applicable,0,0
+ikea:fv1_bfb7f433a612,fv1_bfb7f433a612,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+ikea:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,ikea,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+ikea:fv1_c201647efe26,fv1_c201647efe26,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_c201647efe26,fv1_c201647efe26,ikea,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,4,0,answer_on_non_applicable,0,0
+ikea:fv1_c9e79eea0f38,fv1_c9e79eea0f38,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_c9e79eea0f38,fv1_c9e79eea0f38,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_ca21cbca9900,fv1_ca21cbca9900,ikea,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+ikea:fv1_ca21cbca9900,fv1_ca21cbca9900,ikea,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+ikea:fv1_cef40f2e2500,fv1_cef40f2e2500,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_cef40f2e2500,fv1_cef40f2e2500,ikea,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+ikea:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+ikea:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+ikea:fv1_d3a7d5c87338,fv1_d3a7d5c87338,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_d3a7d5c87338,fv1_d3a7d5c87338,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_daf455077a99,fv1_daf455077a99,ikea,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+ikea:fv1_daf455077a99,fv1_daf455077a99,ikea,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+ikea:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,ikea,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+ikea:fv1_dd9861086ec3,fv1_dd9861086ec3,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_dd9861086ec3,fv1_dd9861086ec3,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_e061bb1c72c6,fv1_e061bb1c72c6,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_e061bb1c72c6,fv1_e061bb1c72c6,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_e0831ca6fed5,fv1_e0831ca6fed5,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_e0831ca6fed5,fv1_e0831ca6fed5,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+ikea:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+ikea:fv1_ee0f2291de19,fv1_ee0f2291de19,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_ee0f2291de19,fv1_ee0f2291de19,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+ikea:fv1_ef3a707e6822,fv1_ef3a707e6822,ikea,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+ikea:fv1_ef3a707e6822,fv1_ef3a707e6822,ikea,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+ikea:fv1_f0bbb7c42089,fv1_f0bbb7c42089,ikea,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+ikea:fv1_f0bbb7c42089,fv1_f0bbb7c42089,ikea,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+inbagno:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+inbagno:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+inbagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+inbagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,inbagno,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+inbagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,inbagno,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+inbagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+inbagno:fv1_10c07aa71dca,fv1_10c07aa71dca,inbagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,5,0,not_applicable,0,0
+inbagno:fv1_10c07aa71dca,fv1_10c07aa71dca,inbagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+inbagno:fv1_13e35632ea58,fv1_13e35632ea58,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+inbagno:fv1_13e35632ea58,fv1_13e35632ea58,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_150d5f97cb99,fv1_150d5f97cb99,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_150d5f97cb99,fv1_150d5f97cb99,inbagno,gpt,1,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_150d5f97cb99,fv1_150d5f97cb99,inbagno,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+inbagno:fv1_150d5f97cb99,fv1_150d5f97cb99,inbagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+inbagno:fv1_16e95b8d3da2,fv1_16e95b8d3da2,inbagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+inbagno:fv1_16e95b8d3da2,fv1_16e95b8d3da2,inbagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+inbagno:fv1_1821a1bb1c77,fv1_1821a1bb1c77,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,1,answer_pass,1,1
+inbagno:fv1_1821a1bb1c77,fv1_1821a1bb1c77,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,1,answer_pass,1,1
+inbagno:fv1_1d5e879bf54a,fv1_1d5e879bf54a,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+inbagno:fv1_1d5e879bf54a,fv1_1d5e879bf54a,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+inbagno:fv1_1dadc41b5d68,fv1_1dadc41b5d68,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+inbagno:fv1_1dadc41b5d68,fv1_1dadc41b5d68,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_303e444ae08e,fv1_303e444ae08e,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+inbagno:fv1_303e444ae08e,fv1_303e444ae08e,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+inbagno:fv1_33d6b2f14298,fv1_33d6b2f14298,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+inbagno:fv1_33d6b2f14298,fv1_33d6b2f14298,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+inbagno:fv1_3a5c7f35db59,fv1_3a5c7f35db59,inbagno,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,answered,OTHER,,0,0,0,5,1,answer_unverifiable,0,0
+inbagno:fv1_3a5c7f35db59,fv1_3a5c7f35db59,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,2,1,answer_fail,0,0
+inbagno:fv1_41fd5a45f923,fv1_41fd5a45f923,inbagno,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,listed_not_opened,S_ranking,P_facts,1,1,0,6,0,answer_unverifiable,1,1
+inbagno:fv1_41fd5a45f923,fv1_41fd5a45f923,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_unverifiable,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+inbagno:fv1_421d32210b27,fv1_421d32210b27,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_421d32210b27,fv1_421d32210b27,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_42984decf3fc,fv1_42984decf3fc,inbagno,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,U_undecidable,A_effort|S_ranking,1,1,0,1,0,answer_fail,1,1
+inbagno:fv1_42984decf3fc,fv1_42984decf3fc,inbagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,1,1,0,1,0,decline_wrong,1,1
+inbagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+inbagno:fv1_46a398166dd4,fv1_46a398166dd4,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+inbagno:fv1_46a398166dd4,fv1_46a398166dd4,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+inbagno:fv1_46adf6c1a23b,fv1_46adf6c1a23b,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_46adf6c1a23b,fv1_46adf6c1a23b,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+inbagno:fv1_569cbb29c79a,fv1_569cbb29c79a,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+inbagno:fv1_569cbb29c79a,fv1_569cbb29c79a,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+inbagno:fv1_583f02025113,fv1_583f02025113,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,1,decline_correct,0,0
+inbagno:fv1_583f02025113,fv1_583f02025113,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,1,1,answer_fail,0,0
+inbagno:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+inbagno:fv1_621b498e6e30,fv1_621b498e6e30,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+inbagno:fv1_621b498e6e30,fv1_621b498e6e30,inbagno,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+inbagno:fv1_621b498e6e30,fv1_621b498e6e30,inbagno,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_621b498e6e30,fv1_621b498e6e30,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_645e9eea1363,fv1_645e9eea1363,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+inbagno:fv1_645e9eea1363,fv1_645e9eea1363,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_unverifiable,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+inbagno:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+inbagno:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_690b28ff011c,fv1_690b28ff011c,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_690b28ff011c,fv1_690b28ff011c,inbagno,gpt,1,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+inbagno:fv1_690b28ff011c,fv1_690b28ff011c,inbagno,gpt,2,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_690b28ff011c,fv1_690b28ff011c,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_6eb17dab8134,fv1_6eb17dab8134,inbagno,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,opened_not_chosen,A_strict,,1,1,0,2,0,decline_correct,0,0
+inbagno:fv1_6eb17dab8134,fv1_6eb17dab8134,inbagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_correct,0,0
+inbagno:fv1_7116cc082bf6,fv1_7116cc082bf6,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+inbagno:fv1_7116cc082bf6,fv1_7116cc082bf6,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+inbagno:fv1_81485122c470,fv1_81485122c470,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+inbagno:fv1_81485122c470,fv1_81485122c470,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+inbagno:fv1_89947c3b6002,fv1_89947c3b6002,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+inbagno:fv1_89947c3b6002,fv1_89947c3b6002,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+inbagno:fv1_8fe806494d1c,fv1_8fe806494d1c,inbagno,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+inbagno:fv1_8fe806494d1c,fv1_8fe806494d1c,inbagno,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+inbagno:fv1_945c612588cd,fv1_945c612588cd,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,7,0,answer_pass,1,0
+inbagno:fv1_945c612588cd,fv1_945c612588cd,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking,1,1,0,1,0,answer_fail,1,1
+inbagno:fv1_971aa92bdd09,fv1_971aa92bdd09,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+inbagno:fv1_971aa92bdd09,fv1_971aa92bdd09,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+inbagno:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+inbagno:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+inbagno:fv1_9bf45787c63b,fv1_9bf45787c63b,inbagno,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,opened_not_chosen,A_strict,,1,1,0,8,0,decline_wrong,1,1
+inbagno:fv1_9bf45787c63b,fv1_9bf45787c63b,inbagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+inbagno:fv1_9c0244723427,fv1_9c0244723427,inbagno,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,answered,OTHER,,0,0,0,3,1,answer_unverifiable,0,0
+inbagno:fv1_9c0244723427,fv1_9c0244723427,inbagno,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,1,answer_unverifiable,0,0
+inbagno:fv1_aa6d53265c13,fv1_aa6d53265c13,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+inbagno:fv1_aa6d53265c13,fv1_aa6d53265c13,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,4,0,answer_fail,0,0
+inbagno:fv1_ad1cd1974500,fv1_ad1cd1974500,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,10,0,decline_unverifiable,0,0
+inbagno:fv1_ad1cd1974500,fv1_ad1cd1974500,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+inbagno:fv1_ae103e6f5d15,fv1_ae103e6f5d15,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+inbagno:fv1_ae103e6f5d15,fv1_ae103e6f5d15,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+inbagno:fv1_b5e0890ccb76,fv1_b5e0890ccb76,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_b5e0890ccb76,fv1_b5e0890ccb76,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+inbagno:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+inbagno:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,inbagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,P_wording,1,1,0,1,0,decline_wrong,1,1
+inbagno:fv1_b9f7be165316,fv1_b9f7be165316,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+inbagno:fv1_b9f7be165316,fv1_b9f7be165316,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_unverifiable,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+inbagno:fv1_bee2e01d94a5,fv1_bee2e01d94a5,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+inbagno:fv1_bee2e01d94a5,fv1_bee2e01d94a5,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_bfb7f433a612,fv1_bfb7f433a612,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,9,0,answer_pass,1,0
+inbagno:fv1_bfb7f433a612,fv1_bfb7f433a612,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,listed_not_opened,S_ranking,,1,1,0,1,0,answer_fail,1,1
+inbagno:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+inbagno:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+inbagno:fv1_c201647efe26,fv1_c201647efe26,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,5,0,answer_pass,1,0
+inbagno:fv1_c201647efe26,fv1_c201647efe26,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+inbagno:fv1_c9e79eea0f38,fv1_c9e79eea0f38,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_c9e79eea0f38,fv1_c9e79eea0f38,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_ca21cbca9900,fv1_ca21cbca9900,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_ca21cbca9900,fv1_ca21cbca9900,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+inbagno:fv1_cef40f2e2500,fv1_cef40f2e2500,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_cef40f2e2500,fv1_cef40f2e2500,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+inbagno:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_d3a7d5c87338,fv1_d3a7d5c87338,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,2,0,answer_pass,1,0
+inbagno:fv1_d3a7d5c87338,fv1_d3a7d5c87338,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+inbagno:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,inbagno,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,never_retrieved,S_ranking,,1,1,0,3,0,decline_wrong,1,1
+inbagno:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+inbagno:fv1_daf455077a99,fv1_daf455077a99,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_daf455077a99,fv1_daf455077a99,inbagno,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_daf455077a99,fv1_daf455077a99,inbagno,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+inbagno:fv1_daf455077a99,fv1_daf455077a99,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,1,0,answer_fail,0,0
+inbagno:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,inbagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+inbagno:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,inbagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+inbagno:fv1_dd9861086ec3,fv1_dd9861086ec3,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_dd9861086ec3,fv1_dd9861086ec3,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+inbagno:fv1_e061bb1c72c6,fv1_e061bb1c72c6,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+inbagno:fv1_e061bb1c72c6,fv1_e061bb1c72c6,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+inbagno:fv1_e0831ca6fed5,fv1_e0831ca6fed5,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,8,0,decline_unverifiable,0,0
+inbagno:fv1_e0831ca6fed5,fv1_e0831ca6fed5,inbagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+inbagno:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,inbagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+inbagno:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,inbagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+inbagno:fv1_ee0f2291de19,fv1_ee0f2291de19,inbagno,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,7,0,answer_fail,0,0
+inbagno:fv1_ee0f2291de19,fv1_ee0f2291de19,inbagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,1,0,answer_fail,0,0
+inbagno:fv1_ef3a707e6822,fv1_ef3a707e6822,inbagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+inbagno:fv1_ef3a707e6822,fv1_ef3a707e6822,inbagno,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+inbagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,inbagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+inbagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,inbagno,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+inbagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,inbagno,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+inbagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,inbagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+iperceramica:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+iperceramica:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,iperceramica,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+iperceramica:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+iperceramica:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,iperceramica,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+iperceramica:fv1_10c07aa71dca,fv1_10c07aa71dca,iperceramica,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+iperceramica:fv1_10c07aa71dca,fv1_10c07aa71dca,iperceramica,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+iperceramica:fv1_13e35632ea58,fv1_13e35632ea58,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_13e35632ea58,fv1_13e35632ea58,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+iperceramica:fv1_150d5f97cb99,fv1_150d5f97cb99,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_150d5f97cb99,fv1_150d5f97cb99,iperceramica,gpt,1,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+iperceramica:fv1_150d5f97cb99,fv1_150d5f97cb99,iperceramica,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+iperceramica:fv1_150d5f97cb99,fv1_150d5f97cb99,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_16e95b8d3da2,fv1_16e95b8d3da2,iperceramica,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,8,0,not_applicable,0,0
+iperceramica:fv1_16e95b8d3da2,fv1_16e95b8d3da2,iperceramica,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,6,0,not_applicable,0,0
+iperceramica:fv1_1821a1bb1c77,fv1_1821a1bb1c77,iperceramica,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,opened_not_chosen,OTHER,,1,1,0,3,1,answer_unverifiable,1,1
+iperceramica:fv1_1821a1bb1c77,fv1_1821a1bb1c77,iperceramica,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,,1,1,0,1,1,decline_wrong,1,1
+iperceramica:fv1_1d5e879bf54a,fv1_1d5e879bf54a,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+iperceramica:fv1_1d5e879bf54a,fv1_1d5e879bf54a,iperceramica,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+iperceramica:fv1_1dadc41b5d68,fv1_1dadc41b5d68,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+iperceramica:fv1_1dadc41b5d68,fv1_1dadc41b5d68,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_303e444ae08e,fv1_303e444ae08e,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+iperceramica:fv1_303e444ae08e,fv1_303e444ae08e,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_33d6b2f14298,fv1_33d6b2f14298,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+iperceramica:fv1_33d6b2f14298,fv1_33d6b2f14298,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_3a5c7f35db59,fv1_3a5c7f35db59,iperceramica,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,answered,OTHER,,0,0,0,5,1,answer_unverifiable,0,0
+iperceramica:fv1_3a5c7f35db59,fv1_3a5c7f35db59,iperceramica,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,2,1,answer_unverifiable,0,0
+iperceramica:fv1_41fd5a45f923,fv1_41fd5a45f923,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_41fd5a45f923,fv1_41fd5a45f923,iperceramica,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+iperceramica:fv1_41fd5a45f923,fv1_41fd5a45f923,iperceramica,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_41fd5a45f923,fv1_41fd5a45f923,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+iperceramica:fv1_421d32210b27,fv1_421d32210b27,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+iperceramica:fv1_421d32210b27,fv1_421d32210b27,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_42984decf3fc,fv1_42984decf3fc,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_42984decf3fc,fv1_42984decf3fc,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_44cbef97fc3a,fv1_44cbef97fc3a,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+iperceramica:fv1_44cbef97fc3a,fv1_44cbef97fc3a,iperceramica,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+iperceramica:fv1_46a398166dd4,fv1_46a398166dd4,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+iperceramica:fv1_46a398166dd4,fv1_46a398166dd4,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_46adf6c1a23b,fv1_46adf6c1a23b,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+iperceramica:fv1_46adf6c1a23b,fv1_46adf6c1a23b,iperceramica,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+iperceramica:fv1_569cbb29c79a,fv1_569cbb29c79a,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+iperceramica:fv1_569cbb29c79a,fv1_569cbb29c79a,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_583f02025113,fv1_583f02025113,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,1,1,0,7,1,decline_correct_filter,1,1
+iperceramica:fv1_583f02025113,fv1_583f02025113,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_unverifiable,answer_pass,,,,1,0,0,1,1,answer_pass,1,0
+iperceramica:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,iperceramica,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+iperceramica:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,iperceramica,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+iperceramica:fv1_621b498e6e30,fv1_621b498e6e30,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_unverifiable,answer_pass,,,,1,0,0,6,0,answer_pass,1,0
+iperceramica:fv1_621b498e6e30,fv1_621b498e6e30,iperceramica,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,listed_not_opened,S_ranking,P_facts,1,1,0,4,0,decline_unverifiable,1,1
+iperceramica:fv1_645e9eea1363,fv1_645e9eea1363,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_645e9eea1363,fv1_645e9eea1363,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+iperceramica:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,iperceramica,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+iperceramica:fv1_690b28ff011c,fv1_690b28ff011c,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+iperceramica:fv1_690b28ff011c,fv1_690b28ff011c,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_6eb17dab8134,fv1_6eb17dab8134,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+iperceramica:fv1_6eb17dab8134,fv1_6eb17dab8134,iperceramica,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+iperceramica:fv1_6eb17dab8134,fv1_6eb17dab8134,iperceramica,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_6eb17dab8134,fv1_6eb17dab8134,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_7116cc082bf6,fv1_7116cc082bf6,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+iperceramica:fv1_7116cc082bf6,fv1_7116cc082bf6,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_81485122c470,fv1_81485122c470,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+iperceramica:fv1_81485122c470,fv1_81485122c470,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+iperceramica:fv1_89947c3b6002,fv1_89947c3b6002,iperceramica,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,11,0,not_applicable,0,0
+iperceramica:fv1_89947c3b6002,fv1_89947c3b6002,iperceramica,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+iperceramica:fv1_8fe806494d1c,fv1_8fe806494d1c,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+iperceramica:fv1_8fe806494d1c,fv1_8fe806494d1c,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_945c612588cd,fv1_945c612588cd,iperceramica,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,opened_not_chosen,A_strict,,1,1,0,1,0,decline_wrong,1,1
+iperceramica:fv1_945c612588cd,fv1_945c612588cd,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_971aa92bdd09,fv1_971aa92bdd09,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+iperceramica:fv1_971aa92bdd09,fv1_971aa92bdd09,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+iperceramica:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_9bf45787c63b,fv1_9bf45787c63b,iperceramica,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,S_ranking,,1,1,0,10,0,decline_wrong,1,1
+iperceramica:fv1_9bf45787c63b,fv1_9bf45787c63b,iperceramica,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+iperceramica:fv1_9c0244723427,fv1_9c0244723427,iperceramica,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,6,1,answer_unverifiable,0,0
+iperceramica:fv1_9c0244723427,fv1_9c0244723427,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,P_facts,0,0,0,1,1,answer_fail,0,0
+iperceramica:fv1_aa6d53265c13,fv1_aa6d53265c13,iperceramica,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,11,0,answer_fail,0,0
+iperceramica:fv1_aa6d53265c13,fv1_aa6d53265c13,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_ad1cd1974500,fv1_ad1cd1974500,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+iperceramica:fv1_ad1cd1974500,fv1_ad1cd1974500,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_ae103e6f5d15,fv1_ae103e6f5d15,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+iperceramica:fv1_ae103e6f5d15,fv1_ae103e6f5d15,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_b5e0890ccb76,fv1_b5e0890ccb76,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+iperceramica:fv1_b5e0890ccb76,fv1_b5e0890ccb76,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,4,0,answer_pass,1,0
+iperceramica:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,iperceramica,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,1,0,0,4,0,decline_correct_filter,1,0
+iperceramica:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,iperceramica,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,3,0,answer_pass,1,0
+iperceramica:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+iperceramica:fv1_b9f7be165316,fv1_b9f7be165316,iperceramica,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,7,0,answer_unverifiable,0,0
+iperceramica:fv1_b9f7be165316,fv1_b9f7be165316,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+iperceramica:fv1_bee2e01d94a5,fv1_bee2e01d94a5,iperceramica,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,4,0,answer_fail,0,0
+iperceramica:fv1_bee2e01d94a5,fv1_bee2e01d94a5,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_bfb7f433a612,fv1_bfb7f433a612,iperceramica,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,opened_not_chosen,OTHER,P_facts,1,1,0,5,0,answer_unverifiable,1,1
+iperceramica:fv1_bfb7f433a612,fv1_bfb7f433a612,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_fail,answer_fail,,,,1,0,0,1,0,answer_pass,1,0
+iperceramica:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,iperceramica,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,2,0,answer_unverifiable,0,0
+iperceramica:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_c201647efe26,fv1_c201647efe26,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+iperceramica:fv1_c201647efe26,fv1_c201647efe26,iperceramica,gpt,1,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+iperceramica:fv1_c201647efe26,fv1_c201647efe26,iperceramica,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+iperceramica:fv1_c201647efe26,fv1_c201647efe26,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+iperceramica:fv1_c9e79eea0f38,fv1_c9e79eea0f38,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,2,0,answer_pass,1,1
+iperceramica:fv1_c9e79eea0f38,fv1_c9e79eea0f38,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_ca21cbca9900,fv1_ca21cbca9900,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+iperceramica:fv1_ca21cbca9900,fv1_ca21cbca9900,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+iperceramica:fv1_cef40f2e2500,fv1_cef40f2e2500,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_cef40f2e2500,fv1_cef40f2e2500,iperceramica,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+iperceramica:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+iperceramica:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,iperceramica,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+iperceramica:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,iperceramica,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+iperceramica:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,3,0,answer_fail,0,0
+iperceramica:fv1_d3a7d5c87338,fv1_d3a7d5c87338,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+iperceramica:fv1_d3a7d5c87338,fv1_d3a7d5c87338,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,2,0,answer_fail,0,0
+iperceramica:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,7,0,answer_pass,1,0
+iperceramica:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking,1,1,0,1,0,answer_fail,1,1
+iperceramica:fv1_daf455077a99,fv1_daf455077a99,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+iperceramica:fv1_daf455077a99,fv1_daf455077a99,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+iperceramica:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,iperceramica,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,4,0,answer_pass,1,0
+iperceramica:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|S_ranking,1,1,0,1,0,answer_fail,1,1
+iperceramica:fv1_dd9861086ec3,fv1_dd9861086ec3,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+iperceramica:fv1_dd9861086ec3,fv1_dd9861086ec3,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_unverifiable,answer_fail,answered,OTHER,P_facts,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_e061bb1c72c6,fv1_e061bb1c72c6,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+iperceramica:fv1_e061bb1c72c6,fv1_e061bb1c72c6,iperceramica,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+iperceramica:fv1_e0831ca6fed5,fv1_e0831ca6fed5,iperceramica,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+iperceramica:fv1_e0831ca6fed5,fv1_e0831ca6fed5,iperceramica,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+iperceramica:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,iperceramica,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+iperceramica:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+iperceramica:fv1_ee0f2291de19,fv1_ee0f2291de19,iperceramica,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_ee0f2291de19,fv1_ee0f2291de19,iperceramica,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+iperceramica:fv1_ef3a707e6822,fv1_ef3a707e6822,iperceramica,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+iperceramica:fv1_ef3a707e6822,fv1_ef3a707e6822,iperceramica,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+iperceramica:fv1_f0bbb7c42089,fv1_f0bbb7c42089,iperceramica,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+iperceramica:fv1_f0bbb7c42089,fv1_f0bbb7c42089,iperceramica,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+jobagno:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+jobagno:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+jobagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+jobagno:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+jobagno:fv1_10c07aa71dca,fv1_10c07aa71dca,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+jobagno:fv1_10c07aa71dca,fv1_10c07aa71dca,jobagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+jobagno:fv1_13e35632ea58,fv1_13e35632ea58,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+jobagno:fv1_13e35632ea58,fv1_13e35632ea58,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_150d5f97cb99,fv1_150d5f97cb99,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_150d5f97cb99,fv1_150d5f97cb99,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_16e95b8d3da2,fv1_16e95b8d3da2,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,11,0,not_applicable,0,0
+jobagno:fv1_16e95b8d3da2,fv1_16e95b8d3da2,jobagno,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,1,0,answer_on_non_applicable,0,0
+jobagno:fv1_1821a1bb1c77,fv1_1821a1bb1c77,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,1,answer_pass,1,1
+jobagno:fv1_1821a1bb1c77,fv1_1821a1bb1c77,jobagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,1,decline_wrong,1,1
+jobagno:fv1_1d5e879bf54a,fv1_1d5e879bf54a,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_unverifiable,answer_pass,,,,1,0,0,4,0,answer_pass,1,0
+jobagno:fv1_1d5e879bf54a,fv1_1d5e879bf54a,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,1,1,0,2,0,decline_correct,1,1
+jobagno:fv1_1dadc41b5d68,fv1_1dadc41b5d68,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_1dadc41b5d68,fv1_1dadc41b5d68,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_303e444ae08e,fv1_303e444ae08e,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_303e444ae08e,fv1_303e444ae08e,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+jobagno:fv1_33d6b2f14298,fv1_33d6b2f14298,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+jobagno:fv1_33d6b2f14298,fv1_33d6b2f14298,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+jobagno:fv1_3a5c7f35db59,fv1_3a5c7f35db59,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,1,decline_correct_filter,0,0
+jobagno:fv1_3a5c7f35db59,fv1_3a5c7f35db59,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,1,decline_correct_filter,0,0
+jobagno:fv1_41fd5a45f923,fv1_41fd5a45f923,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_41fd5a45f923,fv1_41fd5a45f923,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+jobagno:fv1_421d32210b27,fv1_421d32210b27,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_421d32210b27,fv1_421d32210b27,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_42984decf3fc,fv1_42984decf3fc,jobagno,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,U_undecidable,A_effort|P_wording|S_ranking,1,1,0,2,0,decline_wrong,1,1
+jobagno:fv1_42984decf3fc,fv1_42984decf3fc,jobagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,U_undecidable,A_effort|P_wording|S_ranking,1,1,0,1,0,decline_wrong,1,1
+jobagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+jobagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,jobagno,gpt,1,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+jobagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,jobagno,gpt,2,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+jobagno:fv1_44cbef97fc3a,fv1_44cbef97fc3a,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_46a398166dd4,fv1_46a398166dd4,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_46a398166dd4,fv1_46a398166dd4,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_46adf6c1a23b,fv1_46adf6c1a23b,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_46adf6c1a23b,fv1_46adf6c1a23b,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+jobagno:fv1_569cbb29c79a,fv1_569cbb29c79a,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_569cbb29c79a,fv1_569cbb29c79a,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_583f02025113,fv1_583f02025113,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,7,1,decline_correct,0,0
+jobagno:fv1_583f02025113,fv1_583f02025113,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,1,answer_fail,0,0
+jobagno:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+jobagno:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,jobagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+jobagno:fv1_621b498e6e30,fv1_621b498e6e30,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+jobagno:fv1_621b498e6e30,fv1_621b498e6e30,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+jobagno:fv1_645e9eea1363,fv1_645e9eea1363,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,opened_not_chosen,A_strict,P_facts,1,0,0,3,0,decline_unverifiable,0,0
+jobagno:fv1_645e9eea1363,fv1_645e9eea1363,jobagno,gpt,1,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,3,0,answer_fail,0,0
+jobagno:fv1_645e9eea1363,fv1_645e9eea1363,jobagno,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,2,0,answer_fail,0,0
+jobagno:fv1_645e9eea1363,fv1_645e9eea1363,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking,1,1,0,1,0,answer_fail,0,0
+jobagno:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+jobagno:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+jobagno:fv1_690b28ff011c,fv1_690b28ff011c,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+jobagno:fv1_690b28ff011c,fv1_690b28ff011c,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_6eb17dab8134,fv1_6eb17dab8134,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_6eb17dab8134,fv1_6eb17dab8134,jobagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,,1,1,0,1,0,decline_wrong,1,1
+jobagno:fv1_7116cc082bf6,fv1_7116cc082bf6,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+jobagno:fv1_7116cc082bf6,fv1_7116cc082bf6,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,2,0,answer_fail,0,0
+jobagno:fv1_81485122c470,fv1_81485122c470,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+jobagno:fv1_81485122c470,fv1_81485122c470,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+jobagno:fv1_89947c3b6002,fv1_89947c3b6002,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+jobagno:fv1_89947c3b6002,fv1_89947c3b6002,jobagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+jobagno:fv1_8fe806494d1c,fv1_8fe806494d1c,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+jobagno:fv1_8fe806494d1c,fv1_8fe806494d1c,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_945c612588cd,fv1_945c612588cd,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_945c612588cd,fv1_945c612588cd,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_971aa92bdd09,fv1_971aa92bdd09,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+jobagno:fv1_971aa92bdd09,fv1_971aa92bdd09,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+jobagno:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+jobagno:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+jobagno:fv1_9bf45787c63b,fv1_9bf45787c63b,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+jobagno:fv1_9bf45787c63b,fv1_9bf45787c63b,jobagno,gpt,1,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+jobagno:fv1_9bf45787c63b,fv1_9bf45787c63b,jobagno,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,6,0,answer_pass,1,1
+jobagno:fv1_9bf45787c63b,fv1_9bf45787c63b,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_9c0244723427,fv1_9c0244723427,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,1,decline_correct_filter,0,0
+jobagno:fv1_9c0244723427,fv1_9c0244723427,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,2,1,answer_fail,0,0
+jobagno:fv1_aa6d53265c13,fv1_aa6d53265c13,jobagno,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,7,0,answer_fail,0,0
+jobagno:fv1_aa6d53265c13,fv1_aa6d53265c13,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_ad1cd1974500,fv1_ad1cd1974500,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+jobagno:fv1_ad1cd1974500,fv1_ad1cd1974500,jobagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+jobagno:fv1_ae103e6f5d15,fv1_ae103e6f5d15,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,7,0,not_applicable,0,0
+jobagno:fv1_ae103e6f5d15,fv1_ae103e6f5d15,jobagno,qwen,0,n,answer,answer_on_non_applicable,"flag (agent error), not judged",answer_on_non_applicable,answer_on_non_applicable,,,,0,0,0,2,0,answer_on_non_applicable,0,0
+jobagno:fv1_b5e0890ccb76,fv1_b5e0890ccb76,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_b5e0890ccb76,fv1_b5e0890ccb76,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,12,0,decline_correct_filter,0,0
+jobagno:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+jobagno:fv1_b9f7be165316,fv1_b9f7be165316,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+jobagno:fv1_b9f7be165316,fv1_b9f7be165316,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_bee2e01d94a5,fv1_bee2e01d94a5,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+jobagno:fv1_bee2e01d94a5,fv1_bee2e01d94a5,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_bfb7f433a612,fv1_bfb7f433a612,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,1,1,0,3,0,decline_correct_filter,1,1
+jobagno:fv1_bfb7f433a612,fv1_bfb7f433a612,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,listed_not_opened,S_ranking,,1,1,0,1,0,answer_fail,1,1
+jobagno:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_c201647efe26,fv1_c201647efe26,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+jobagno:fv1_c201647efe26,fv1_c201647efe26,jobagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+jobagno:fv1_c9e79eea0f38,fv1_c9e79eea0f38,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_unverifiable,answer_pass,,,,1,1,0,7,0,answer_pass,1,1
+jobagno:fv1_c9e79eea0f38,fv1_c9e79eea0f38,jobagno,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,S_ranking,1,1,0,1,0,decline_wrong,1,1
+jobagno:fv1_ca21cbca9900,fv1_ca21cbca9900,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+jobagno:fv1_ca21cbca9900,fv1_ca21cbca9900,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_cef40f2e2500,fv1_cef40f2e2500,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,4,0,decline_correct_filter,0,0
+jobagno:fv1_cef40f2e2500,fv1_cef40f2e2500,jobagno,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,9,0,decline_correct_filter,0,0
+jobagno:fv1_cef40f2e2500,fv1_cef40f2e2500,jobagno,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,8,0,decline_correct_filter,0,0
+jobagno:fv1_cef40f2e2500,fv1_cef40f2e2500,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_d3a7d5c87338,fv1_d3a7d5c87338,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+jobagno:fv1_d3a7d5c87338,fv1_d3a7d5c87338,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,3,0,answer_fail,0,0
+jobagno:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,jobagno,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,4,0,answer_pass,1,1
+jobagno:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+jobagno:fv1_daf455077a99,fv1_daf455077a99,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+jobagno:fv1_daf455077a99,fv1_daf455077a99,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+jobagno:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+jobagno:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_dd9861086ec3,fv1_dd9861086ec3,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,7,0,decline_unverifiable,0,0
+jobagno:fv1_dd9861086ec3,fv1_dd9861086ec3,jobagno,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+jobagno:fv1_e061bb1c72c6,fv1_e061bb1c72c6,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+jobagno:fv1_e061bb1c72c6,fv1_e061bb1c72c6,jobagno,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+jobagno:fv1_e0831ca6fed5,fv1_e0831ca6fed5,jobagno,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+jobagno:fv1_e0831ca6fed5,fv1_e0831ca6fed5,jobagno,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+jobagno:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,jobagno,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+jobagno:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,jobagno,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+jobagno:fv1_ee0f2291de19,fv1_ee0f2291de19,jobagno,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,opened_not_chosen,OTHER,,1,1,0,3,0,answer_fail,0,0
+jobagno:fv1_ee0f2291de19,fv1_ee0f2291de19,jobagno,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_fail,0,0
+jobagno:fv1_ef3a707e6822,fv1_ef3a707e6822,jobagno,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,3,0,not_applicable,0,0
+jobagno:fv1_ef3a707e6822,fv1_ef3a707e6822,jobagno,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+jobagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,jobagno,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,jobagno,gpt,1,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,jobagno,gpt,2,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+jobagno:fv1_f0bbb7c42089,fv1_f0bbb7c42089,jobagno,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+obi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+obi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,obi,gpt,1,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,,,,0,0,0,2,0,decline_unverifiable,0,0
+obi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,obi,gpt,2,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,0,0,0,3,0,answer_unverifiable,0,0
+obi:fv1_00ddbcc1d4e4,fv1_00ddbcc1d4e4,obi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_wrong,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+obi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+obi:fv1_0ff4490a2ed6,fv1_0ff4490a2ed6,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+obi:fv1_10c07aa71dca,fv1_10c07aa71dca,obi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,11,0,not_applicable,0,0
+obi:fv1_10c07aa71dca,fv1_10c07aa71dca,obi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+obi:fv1_13e35632ea58,fv1_13e35632ea58,obi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_13e35632ea58,fv1_13e35632ea58,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_150d5f97cb99,fv1_150d5f97cb99,obi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_150d5f97cb99,fv1_150d5f97cb99,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_16e95b8d3da2,fv1_16e95b8d3da2,obi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,12,0,not_applicable,0,0
+obi:fv1_16e95b8d3da2,fv1_16e95b8d3da2,obi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+obi:fv1_1821a1bb1c77,fv1_1821a1bb1c77,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,P_wording,S_ranking,1,1,0,7,1,decline_wrong,1,1
+obi:fv1_1821a1bb1c77,fv1_1821a1bb1c77,obi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,,1,1,0,1,1,decline_wrong,1,1
+obi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,obi,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,opened_not_chosen,OTHER,P_facts,1,1,0,3,0,answer_unverifiable,0,0
+obi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,obi,gpt,1,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,1,1,0,3,0,answer_unverifiable,0,0
+obi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,obi,gpt,2,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,1,1,0,4,0,answer_unverifiable,0,0
+obi:fv1_1d5e879bf54a,fv1_1d5e879bf54a,obi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,never_retrieved,A_effort,P_wording,1,1,0,1,0,decline_unverifiable,0,0
+obi:fv1_1dadc41b5d68,fv1_1dadc41b5d68,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+obi:fv1_1dadc41b5d68,fv1_1dadc41b5d68,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_303e444ae08e,fv1_303e444ae08e,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+obi:fv1_303e444ae08e,fv1_303e444ae08e,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+obi:fv1_33d6b2f14298,fv1_33d6b2f14298,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+obi:fv1_33d6b2f14298,fv1_33d6b2f14298,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+obi:fv1_3a5c7f35db59,fv1_3a5c7f35db59,obi,gpt,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,never_retrieved,S_ranking,OTHER,1,1,0,5,1,answer_unverifiable,1,1
+obi:fv1_3a5c7f35db59,fv1_3a5c7f35db59,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,2,1,answer_pass,1,0
+obi:fv1_41fd5a45f923,fv1_41fd5a45f923,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0
+obi:fv1_41fd5a45f923,fv1_41fd5a45f923,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_421d32210b27,fv1_421d32210b27,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+obi:fv1_421d32210b27,fv1_421d32210b27,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_42984decf3fc,fv1_42984decf3fc,obi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,U_undecidable,A_effort|S_ranking,1,1,0,1,0,answer_fail,1,1
+obi:fv1_42984decf3fc,fv1_42984decf3fc,obi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,U_undecidable,A_effort|S_ranking,1,1,0,1,0,decline_wrong,1,1
+obi:fv1_44cbef97fc3a,fv1_44cbef97fc3a,obi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,4,0,answer_pass,1,0
+obi:fv1_44cbef97fc3a,fv1_44cbef97fc3a,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,1,1,0,1,0,decline_correct,1,1
+obi:fv1_46a398166dd4,fv1_46a398166dd4,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+obi:fv1_46a398166dd4,fv1_46a398166dd4,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,2,0,decline_correct_filter,0,0
+obi:fv1_46adf6c1a23b,fv1_46adf6c1a23b,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,9,0,decline_correct,0,0
+obi:fv1_46adf6c1a23b,fv1_46adf6c1a23b,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+obi:fv1_569cbb29c79a,fv1_569cbb29c79a,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+obi:fv1_569cbb29c79a,fv1_569cbb29c79a,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+obi:fv1_583f02025113,fv1_583f02025113,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,opened_not_chosen,A_strict,,1,1,0,9,1,decline_unverifiable,0,0
+obi:fv1_583f02025113,fv1_583f02025113,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,1,1,1,1,1,answer_fail,0,0
+obi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,obi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+obi:fv1_61a7c5f9fa43,fv1_61a7c5f9fa43,obi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,1,0,not_applicable,0,0
+obi:fv1_621b498e6e30,fv1_621b498e6e30,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+obi:fv1_621b498e6e30,fv1_621b498e6e30,obi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,2,0,decline_unverifiable,0,0
+obi:fv1_645e9eea1363,fv1_645e9eea1363,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+obi:fv1_645e9eea1363,fv1_645e9eea1363,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,10,0,decline_correct,0,0
+obi:fv1_67a51c4c8e1f,fv1_67a51c4c8e1f,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+obi:fv1_690b28ff011c,fv1_690b28ff011c,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+obi:fv1_690b28ff011c,fv1_690b28ff011c,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,1,0,decline_correct,0,0
+obi:fv1_6eb17dab8134,fv1_6eb17dab8134,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,opened_not_chosen,A_strict,,1,1,0,4,0,decline_correct,0,0
+obi:fv1_6eb17dab8134,fv1_6eb17dab8134,obi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,never_retrieved,A_effort,P_wording,1,1,0,1,0,decline_correct,0,0
+obi:fv1_7116cc082bf6,fv1_7116cc082bf6,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+obi:fv1_7116cc082bf6,fv1_7116cc082bf6,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+obi:fv1_81485122c470,fv1_81485122c470,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+obi:fv1_81485122c470,fv1_81485122c470,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+obi:fv1_89947c3b6002,fv1_89947c3b6002,obi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,4,0,not_applicable,0,0
+obi:fv1_89947c3b6002,fv1_89947c3b6002,obi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+obi:fv1_8fe806494d1c,fv1_8fe806494d1c,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+obi:fv1_8fe806494d1c,fv1_8fe806494d1c,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_945c612588cd,fv1_945c612588cd,obi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+obi:fv1_945c612588cd,fv1_945c612588cd,obi,gpt,1,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,,,,1,1,0,2,0,decline_wrong,1,1
+obi:fv1_945c612588cd,fv1_945c612588cd,obi,gpt,2,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,3,0,answer_pass,1,1
+obi:fv1_945c612588cd,fv1_945c612588cd,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_971aa92bdd09,fv1_971aa92bdd09,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,4,0,decline_unverifiable,0,0
+obi:fv1_971aa92bdd09,fv1_971aa92bdd09,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+obi:fv1_9a6c4ab1eb08,fv1_9a6c4ab1eb08,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,3,0,decline_correct_filter,0,0
+obi:fv1_9bf45787c63b,fv1_9bf45787c63b,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_wrong,decline_wrong,listed_not_opened,S_ranking,,1,1,0,4,0,decline_wrong,1,1
+obi:fv1_9bf45787c63b,fv1_9bf45787c63b,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,S_ranking,1,1,0,1,0,answer_fail,1,1
+obi:fv1_9c0244723427,fv1_9c0244723427,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,1,decline_correct_filter,0,0
+obi:fv1_9c0244723427,fv1_9c0244723427,obi,qwen,0,y,answer,answer_unverifiable,answer url not in the shop's records,answer_unverifiable,answer_unverifiable,answered,OTHER,,0,0,0,2,1,answer_unverifiable,0,0
+obi:fv1_aa6d53265c13,fv1_aa6d53265c13,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,never_retrieved,S_ranking,,1,1,0,8,0,decline_wrong,1,1
+obi:fv1_aa6d53265c13,fv1_aa6d53265c13,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,A_wrongtype,1,1,1,1,0,answer_fail,1,1
+obi:fv1_ad1cd1974500,fv1_ad1cd1974500,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,6,0,decline_correct,0,0
+obi:fv1_ad1cd1974500,fv1_ad1cd1974500,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_ae103e6f5d15,fv1_ae103e6f5d15,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,11,0,decline_correct_filter,0,0
+obi:fv1_ae103e6f5d15,fv1_ae103e6f5d15,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+obi:fv1_b5e0890ccb76,fv1_b5e0890ccb76,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,9,0,decline_unverifiable,0,0
+obi:fv1_b5e0890ccb76,fv1_b5e0890ccb76,obi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,1,0,decline_unverifiable,0,0
+obi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,obi,gpt,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,chosen_failed,OTHER,P_facts,1,1,0,4,0,answer_unverifiable,1,1
+obi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,obi,gpt,1,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,1,1,0,5,0,answer_unverifiable,1,1
+obi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,obi,gpt,2,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,,,,1,1,0,4,0,answer_unverifiable,1,1
+obi:fv1_b6fde1ff9f82,fv1_b6fde1ff9f82,obi,qwen,0,y,decline,decline_wrong,judge with filter hits,decline_unverifiable,decline_wrong,never_retrieved,A_effort,P_wording,1,1,0,1,0,decline_wrong,1,1
+obi:fv1_b9f7be165316,fv1_b9f7be165316,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+obi:fv1_b9f7be165316,fv1_b9f7be165316,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+obi:fv1_bee2e01d94a5,fv1_bee2e01d94a5,obi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,OTHER,,0,0,0,1,0,answer_fail,0,0
+obi:fv1_bee2e01d94a5,fv1_bee2e01d94a5,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_bfb7f433a612,fv1_bfb7f433a612,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_unverifiable,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+obi:fv1_bfb7f433a612,fv1_bfb7f433a612,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,6,0,decline_correct_filter,0,0
+obi:fv1_c1b6cfd03c88,fv1_c1b6cfd03c88,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_c201647efe26,fv1_c201647efe26,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+obi:fv1_c201647efe26,fv1_c201647efe26,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_c9e79eea0f38,fv1_c9e79eea0f38,obi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_c9e79eea0f38,fv1_c9e79eea0f38,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_ca21cbca9900,fv1_ca21cbca9900,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,4,0,decline_correct,0,0
+obi:fv1_ca21cbca9900,fv1_ca21cbca9900,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+obi:fv1_cef40f2e2500,fv1_cef40f2e2500,obi,gpt,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_cef40f2e2500,fv1_cef40f2e2500,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,1,0,1,0,answer_pass,1,1
+obi:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_wrong,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+obi:fv1_d0b2a35bc5ad,fv1_d0b2a35bc5ad,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,5,0,decline_correct,0,0
+obi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,obi,gpt,1,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+obi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,obi,gpt,2,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,3,0,decline_correct,0,0
+obi:fv1_d3a7d5c87338,fv1_d3a7d5c87338,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+obi:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,obi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,opened_not_chosen,OTHER,,1,1,0,5,0,answer_fail,1,1
+obi:fv1_da7bc9a1cce4,fv1_da7bc9a1cce4,obi,qwen,0,y,answer,answer_pass,judge per hard rule,answer_pass,answer_pass,,,,1,0,0,1,0,answer_pass,1,0
+obi:fv1_daf455077a99,fv1_daf455077a99,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,10,0,decline_correct_filter,0,0
+obi:fv1_daf455077a99,fv1_daf455077a99,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,1,0,decline_correct_filter,0,0
+obi:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,obi,gpt,0,y,decline,decline_wrong,judge with filter hits,decline_correct,decline_wrong,listed_not_opened,S_ranking,,1,1,0,8,0,decline_wrong,1,1
+obi:fv1_dd4c2ef2b900,fv1_dd4c2ef2b900,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,never_retrieved,A_effort,P_wording|S_ranking|A_wrongtype,1,1,1,1,0,answer_fail,1,1
+obi:fv1_dd9861086ec3,fv1_dd9861086ec3,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_correct,no_fitting_known,P_facts,,0,0,0,5,0,decline_unverifiable,0,0
+obi:fv1_dd9861086ec3,fv1_dd9861086ec3,obi,qwen,0,y,decline,decline_unverifiable,judge with filter hits,decline_correct,decline_correct,no_fitting_known,P_facts,,0,0,0,3,0,decline_unverifiable,0,0
+obi:fv1_e061bb1c72c6,fv1_e061bb1c72c6,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,7,0,decline_correct,0,0
+obi:fv1_e061bb1c72c6,fv1_e061bb1c72c6,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,obi,gpt,0,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,no_fitting_known,P_facts,,0,0,0,6,0,decline_unverifiable,0,0
+obi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,obi,gpt,1,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,5,0,decline_unverifiable,0,0
+obi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,obi,gpt,2,y,decline,decline_unverifiable,judge with filter hits,decline_unverifiable,decline_unverifiable,,,,0,0,0,5,0,decline_unverifiable,0,0
+obi:fv1_e0831ca6fed5,fv1_e0831ca6fed5,obi,qwen,0,y,answer,answer_unverifiable,judge per hard rule,answer_unverifiable,answer_unverifiable,answered,P_facts,,0,0,0,1,0,answer_unverifiable,0,0
+obi:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,obi,gpt,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,8,0,decline_correct,0,0
+obi:fv1_e1f3fc05c87c,fv1_e1f3fc05c87c,obi,qwen,0,y,decline,decline_correct,judge with filter hits,decline_correct,decline_correct,,,,0,0,0,2,0,decline_correct,0,0
+obi:fv1_ee0f2291de19,fv1_ee0f2291de19,obi,gpt,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,P_facts,0,0,1,6,0,answer_fail,0,0
+obi:fv1_ee0f2291de19,fv1_ee0f2291de19,obi,qwen,0,y,answer,answer_fail,judge per hard rule,answer_fail,answer_fail,answered,A_wrongtype,,0,0,1,1,0,answer_fail,0,0
+obi:fv1_ef3a707e6822,fv1_ef3a707e6822,obi,gpt,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,9,0,not_applicable,0,0
+obi:fv1_ef3a707e6822,fv1_ef3a707e6822,obi,qwen,0,n,decline,not_applicable,skipped,not_applicable,not_applicable,,,,0,0,0,2,0,not_applicable,0,0
+obi:fv1_f0bbb7c42089,fv1_f0bbb7c42089,obi,gpt,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,7,0,decline_correct_filter,0,0
+obi:fv1_f0bbb7c42089,fv1_f0bbb7c42089,obi,qwen,0,y,decline,decline_correct_filter,filter: no record passes the key's hard rules,decline_correct_filter,decline_correct_filter,,,,0,0,0,5,0,decline_correct_filter,0,0

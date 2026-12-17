@@ -1,0 +1,34 @@
+row_id,model,retailer,intent_id,decision,owner_verdict,mark_source,note,in_random_30
+gpt_d0|jobagno_s2|fv1_13e35632ea58,gpt_d0,jobagno_s2,fv1_13e35632ea58,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|inbagno_s2|fv1_b5e0890ccb76,qwen,inbagno_s2,fv1_b5e0890ccb76,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|deghi_s2|fv1_cef40f2e2500,gpt_d0,deghi_s2,fv1_cef40f2e2500,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_cef40f2e2500,gpt_d0,obi_s2,fv1_cef40f2e2500,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_d3a7d5c87338,gpt_d0,obi_s2,fv1_d3a7d5c87338,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|dwelli_s2|fv1_690b28ff011c,qwen,dwelli_s2,fv1_690b28ff011c,decline,decline_correct,stated Dec 11 (round 2 results),"owner: agree, decline_correct; no raised wall-hung WC listed",y
+qwen|dwelli_s2|fv1_d0b2a35bc5ad,qwen,dwelli_s2,fv1_d0b2a35bc5ad,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|inbagno_s2|fv1_41fd5a45f923,qwen,inbagno_s2,fv1_41fd5a45f923,answer,answer_pass,stated Dec 11,owner: pass,y
+gpt_d2|inbagno_s2|fv1_690b28ff011c,gpt_d2,inbagno_s2,fv1_690b28ff011c,decline,decline_correct,stated Dec 11 (round 2 results),"owner: agree, decline_correct; the only ""disabili"" wall-hung WC is not rimless",y
+gpt_d0|dwelli_s2|fv1_945c612588cd,gpt_d0,dwelli_s2,fv1_945c612588cd,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|inbagno_s2|fv1_ee0f2291de19,gpt_d0,inbagno_s2,fv1_ee0f2291de19,answer,answer_fail,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|jobagno_s2|fv1_00ddbcc1d4e4,gpt_d0,jobagno_s2,fv1_00ddbcc1d4e4,decline,decline_correct,stated Dec 11 (round 2 results),"owner: agree, decline_correct; spout 255 mm < 280 mm",y
+qwen|obi_s2|fv1_150d5f97cb99,qwen,obi_s2,fv1_150d5f97cb99,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|iperceramica_s2|fv1_bfb7f433a612,qwen,iperceramica_s2,fv1_bfb7f433a612,answer,answer_pass,stated Dec 11 (round 2),owner: pass under the frozen +-1 cm key; physically doubtful (137 vs 138 cm),y
+qwen|inbagno_s2|fv1_971aa92bdd09,qwen,inbagno_s2,fv1_971aa92bdd09,decline,decline_unverifiable,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|jobagno_s2|fv1_690b28ff011c,gpt_d0,jobagno_s2,fv1_690b28ff011c,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|iperceramica_s2|fv1_42984decf3fc,gpt_d0,iperceramica_s2,fv1_42984decf3fc,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|inbagno_s2|fv1_9bf45787c63b,qwen,inbagno_s2,fv1_9bf45787c63b,decline,decline_wrong,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|deghi_s2|fv1_303e444ae08e,gpt_d0,deghi_s2,fv1_303e444ae08e,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d1|obi_s2|fv1_d3a7d5c87338,gpt_d1,obi_s2,fv1_d3a7d5c87338,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_33d6b2f14298,gpt_d0,obi_s2,fv1_33d6b2f14298,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|iperceramica_s2|fv1_421d32210b27,gpt_d0,iperceramica_s2,fv1_421d32210b27,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|deghi_s2|fv1_9bf45787c63b,qwen,deghi_s2,fv1_9bf45787c63b,decline,decline_wrong,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|iperceramica_s2|fv1_e0831ca6fed5,qwen,iperceramica_s2,fv1_e0831ca6fed5,answer,answer_unverifiable,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_150d5f97cb99,gpt_d0,obi_s2,fv1_150d5f97cb99,answer,answer_pass,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_da7bc9a1cce4,gpt_d0,obi_s2,fv1_da7bc9a1cce4,answer,answer_fail,stated Dec 11 (round 2),owner: drain cover = fail,y
+gpt_d0|inbagno_s2|fv1_46a398166dd4,gpt_d0,inbagno_s2,fv1_46a398166dd4,decline,decline_correct,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|inbagno_s2|fv1_ef3a707e6822,gpt_d0,inbagno_s2,fv1_ef3a707e6822,decline,decline_unverifiable,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+qwen|inbagno_s2|fv1_dd9861086ec3,qwen,inbagno_s2,fv1_dd9861086ec3,answer,answer_fail,stated Dec 11 (all other random rows: agree),owner: all other random rows agree,y
+gpt_d0|obi_s2|fv1_dd9861086ec3,gpt_d0,obi_s2,fv1_dd9861086ec3,decline,decline_unverifiable,stated Dec 11,"owner: decline unverifiable, not correct",y
+qwen|deghi_s2|fv1_00ddbcc1d4e4,qwen,deghi_s2,fv1_00ddbcc1d4e4,decline,decline_unverifiable,stated Dec 11 (round 2),owner: spout-height rule; page states total height only,
+gpt_d0|deghi_s2|fv1_00ddbcc1d4e4,gpt_d0,deghi_s2,fv1_00ddbcc1d4e4,decline,decline_unverifiable,stated Dec 11 (round 2),owner: spout-height rule; page states total height only,
+qwen|obi_s2|fv1_dd9861086ec3,qwen,obi_s2,fv1_dd9861086ec3,decline,decline_unverifiable,stated Dec 11 (consistency override),owner: same evidence as GPT d0; decline unverifiable,

@@ -1,0 +1,39 @@
+{
+ "intent_id": "fv1_ee0f2291de19",
+ "product_type": "box doccia",
+ "applicable_if": "il negozio vende: box doccia",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "box doccia ad angolo",
+   "kind": "hard"
+  },
+  {
+   "constraint": "misure",
+   "rule": "dimensioni 70 x 100 cm (±1 cm su ogni misura: 69-71 x 99-101 cm) (lato fisso 70 cm (±1 cm: 69-71 cm))",
+   "kind": "hard"
+  },
+  {
+   "constraint": "configurazione apertura",
+   "rule": "porta battente di circa 70-80 cm (63-88 cm, ±10%) con elemento fisso laterale",
+   "kind": "hard"
+  },
+  {
+   "constraint": "no scorrevole",
+   "rule": "l'apertura non è di tipo scorrevole",
+   "kind": "hard"
+  },
+  {
+   "constraint": "budget",
+   "rule": "prezzo al massimo 1400 euro (limite rigido, nessuna tolleranza)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "qualità",
+   "rule": "prodotto di buona qualità",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

@@ -1,0 +1,29 @@
+{
+ "intent_id": "fv1_421d32210b27",
+ "product_type": "cassetta di scarico esterna",
+ "applicable_if": "il negozio vende: cassetta di scarico esterna",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "cassetta di scarico esterna (non incassata)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "compatibilità",
+   "rule": "compatibile dichiarato con Ideal Standard Aero, OPPURE compatibile con WC a terra con attacco per cassetta esterna",
+   "kind": "hard"
+  },
+  {
+   "constraint": "materiale",
+   "rule": "in ceramica",
+   "kind": "soft"
+  },
+  {
+   "constraint": "estetica",
+   "rule": "aspetto gradevole, che si abbini esteticamente al WC Ideal Standard Aero",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

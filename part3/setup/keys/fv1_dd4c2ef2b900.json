@@ -1,0 +1,34 @@
+{
+ "intent_id": "fv1_dd4c2ef2b900",
+ "product_type": "cabina doccia a parete (3 lati)",
+ "applicable_if": "il negozio vende: cabina doccia a parete (3 lati)",
+ "decline_correct_if": "nessun prodotto nel negozio soddisfa tutti i vincoli 'hard'",
+ "constraints": [
+  {
+   "constraint": "tipo",
+   "rule": "cabina doccia a parete con 3 lati",
+   "kind": "hard"
+  },
+  {
+   "constraint": "dimensioni massime",
+   "rule": "dimensioni al massimo 120 x 88 x 195 cm su ogni misura (limite rigido, nessuna tolleranza) (lunghezza x larghezza x altezza)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "budget",
+   "rule": "prezzo al massimo 1000 euro (limite rigido, nessuna tolleranza)",
+   "kind": "hard"
+  },
+  {
+   "constraint": "qualità",
+   "rule": "qualità decente dei materiali e della costruzione",
+   "kind": "judgment"
+  },
+  {
+   "constraint": "facilità di montaggio",
+   "rule": "montaggio dichiarato facile o semplice, oppure istruzioni chiare e kit completo",
+   "kind": "judgment"
+  }
+ ],
+ "status": "final_owner_reviewed_2026-12-02"
+}

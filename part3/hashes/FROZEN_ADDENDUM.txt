@@ -1,0 +1,9 @@
+# FROZEN_ADDENDUM: the agent traces are not listed in FROZEN.txt (unchanged). Recorded here, written by analysis/freeze_addendum.py (no model calls).
+# aggregate = sha256 over the lines '<trace file name> <sha256 of the file>' in sorted file-name order (same recipe as the catalogue records in FROZEN.txt).
+# the traces are tracked in git; at the tag below they are identical to these digests (verify: python analysis/freeze_addendum.py --check).
+tag=scored_v2_final
+tag_commit=d4a28b4a2a854aaa2cdd529c56c77a240dd10e4f
+used_traces_n=960  # the 960 traces of the Qwen and GPT-5.5 draw 0 runs (run_id column of the 16 run files)
+used=bc97c8eb64327b56158c438647393056780066dec764e525452c9a1a0e848c59
+all_traces_n=1914  # every file in harness/traces (includes the 2 extra GPT-5.5 draws, the pilot and the earlier runs)
+all=a4f7935970bf1439ef75b7e8e04066423f2a6ee596ac5fc7e5634c1bbad110b8

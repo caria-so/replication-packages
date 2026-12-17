@@ -1,0 +1,9 @@
+shop,records,records_per_crawl_report,index_version,index_version_per_crawl_report,first_page_saved_utc,last_page_saved_utc,fetch_engine,sitemap_urls_in_scope,filter_mode,kept_fetched,product_pages,recall_check_miss_rate,final_mode_and_miss_rate
+bagnodistile,642,642,975e1106bfeb832c,975e1106bfeb832c,2026-12-03T20:04:31+00:00,2026-12-04T15:16:59+00:00,http,"1,392","filtered by the word list, then the recall check (see 3)","1,392 / 1,392","1,082",3 Dec 20:04,4 Dec 15:17; 19.2
+deghi,21683,"21,683",0f82ab5c87ff64fa,0f82ab5c87ff64fa,2026-12-03T20:23:21+00:00,2026-12-05T16:09:09+00:00,chrome-render,"39,598",filtered,"25,476 / 25,476","25,197",3 Dec 20:07,5 Dec 16:09; 44.0
+dwelli,6595,"6,595",a7f403ce2d1ae0e9,a7f403ce2d1ae0e9,2026-12-02T14:43:23+00:00,2026-12-03T20:05:10+00:00,http,"13,726",filtered,"12,226 / 12,226","12,222",2 Dec 14:43,3 Dec 20:05; 29.4
+ikea,897,897,09241727c06f7a67,09241727c06f7a67,2026-12-02T14:50:05+00:00,2026-12-02T18:11:10+00:00,http,"38,191",filtered,"5,226 / 5,226","5,226",2 Dec 14:43,3 Dec 20:04; 29.4
+inbagno,7295,"7,295",69176a7a12434b5d,69176a7a12434b5d,2026-12-02T14:42:46+00:00,2026-12-03T20:04:30+00:00,http,"7,626",full,"7,320 / 7,320","7,295",2 Dec 14:42,3 Dec 20:04; 29.4
+iperceramica,7619,"7,619",3bc30951590f3040,3bc30951590f3040,2026-12-02T14:42:18+00:00,2026-12-04T17:34:56+00:00,http,"16,222",full,"16,222 / 16,222","11,591",2 Dec 14:42,4 Dec 17:44; 51.0
+jobagno,2407,"2,407",83fb630881560e37,83fb630881560e37,2026-12-02T14:42:36+00:00,2026-12-03T20:04:17+00:00,http,"4,340",filtered,"3,769 / 3,769","3,636",2 Dec 14:42,3 Dec 20:04; 29.4
+obi,10396,"10,396",5e20efac8ef25844,5e20efac8ef25844,2026-12-02T14:44:42+00:00,2026-12-03T20:05:15+00:00,http,"110,825",filtered,"22,750 / 22,750","21,604",2 Dec 14:43,3 Dec 20:05; 29.4
